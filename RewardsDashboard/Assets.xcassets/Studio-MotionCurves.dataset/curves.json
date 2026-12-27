@@ -1,0 +1,5108 @@
+{
+  "performance-push": {
+    "duration": 0.483334,
+    "samples": [
+      {
+        "time": 0.0,
+        "progress": 0
+      },
+      {
+        "time": 0.016667,
+        "progress": 0.088785
+      },
+      {
+        "time": 0.033334,
+        "progress": 0.313084
+      },
+      {
+        "time": 0.05,
+        "progress": 0.443925
+      },
+      {
+        "time": 0.066667,
+        "progress": 0.560748
+      },
+      {
+        "time": 0.083334,
+        "progress": 0.654206
+      },
+      {
+        "time": 0.1,
+        "progress": 0.731308
+      },
+      {
+        "time": 0.116667,
+        "progress": 0.794393
+      },
+      {
+        "time": 0.133334,
+        "progress": 0.841121
+      },
+      {
+        "time": 0.15,
+        "progress": 0.878505
+      },
+      {
+        "time": 0.166667,
+        "progress": 0.906542
+      },
+      {
+        "time": 0.183334,
+        "progress": 0.929907
+      },
+      {
+        "time": 0.2,
+        "progress": 0.948598
+      },
+      {
+        "time": 0.216667,
+        "progress": 0.957944
+      },
+      {
+        "time": 0.233334,
+        "progress": 0.969626
+      },
+      {
+        "time": 0.25,
+        "progress": 0.976636
+      },
+      {
+        "time": 0.266667,
+        "progress": 0.981308
+      },
+      {
+        "time": 0.283334,
+        "progress": 0.985981
+      },
+      {
+        "time": 0.300001,
+        "progress": 0.990654
+      },
+      {
+        "time": 0.316667,
+        "progress": 0.990654
+      },
+      {
+        "time": 0.333334,
+        "progress": 0.992991
+      },
+      {
+        "time": 0.350001,
+        "progress": 0.995327
+      },
+      {
+        "time": 0.366667,
+        "progress": 0.995327
+      },
+      {
+        "time": 0.383334,
+        "progress": 0.995327
+      },
+      {
+        "time": 0.400001,
+        "progress": 0.995327
+      },
+      {
+        "time": 0.416667,
+        "progress": 0.995327
+      },
+      {
+        "time": 0.433334,
+        "progress": 0.995327
+      },
+      {
+        "time": 0.450001,
+        "progress": 0.995327
+      },
+      {
+        "time": 0.466667,
+        "progress": 0.995327
+      },
+      {
+        "time": 0.483334,
+        "progress": 1
+      }
+    ],
+    "source": "video-1/performance-push; measured tail shared with quality-push if occluded"
+  },
+  "quality-push": {
+    "duration": 0.483334,
+    "samples": [
+      {
+        "time": 0.0,
+        "progress": 0
+      },
+      {
+        "time": 0.016667,
+        "progress": 0.119159
+      },
+      {
+        "time": 0.033334,
+        "progress": 0.341121
+      },
+      {
+        "time": 0.050001,
+        "progress": 0.471963
+      },
+      {
+        "time": 0.066667,
+        "progress": 0.579439
+      },
+      {
+        "time": 0.083334,
+        "progress": 0.672897
+      },
+      {
+        "time": 0.100001,
+        "progress": 0.745327
+      },
+      {
+        "time": 0.116667,
+        "progress": 0.803738
+      },
+      {
+        "time": 0.133334,
+        "progress": 0.850467
+      },
+      {
+        "time": 0.150001,
+        "progress": 0.885514
+      },
+      {
+        "time": 0.166667,
+        "progress": 0.913551
+      },
+      {
+        "time": 0.183334,
+        "progress": 0.934579
+      },
+      {
+        "time": 0.200001,
+        "progress": 0.950935
+      },
+      {
+        "time": 0.216667,
+        "progress": 0.962617
+      },
+      {
+        "time": 0.233334,
+        "progress": 0.971963
+      },
+      {
+        "time": 0.250001,
+        "progress": 0.976636
+      },
+      {
+        "time": 0.266667,
+        "progress": 0.981308
+      },
+      {
+        "time": 0.283334,
+        "progress": 0.985981
+      },
+      {
+        "time": 0.300001,
+        "progress": 0.990654
+      },
+      {
+        "time": 0.316667,
+        "progress": 0.990654
+      },
+      {
+        "time": 0.333334,
+        "progress": 0.992991
+      },
+      {
+        "time": 0.350001,
+        "progress": 0.995327
+      },
+      {
+        "time": 0.366667,
+        "progress": 0.995327
+      },
+      {
+        "time": 0.383334,
+        "progress": 0.995327
+      },
+      {
+        "time": 0.400001,
+        "progress": 0.995327
+      },
+      {
+        "time": 0.416667,
+        "progress": 0.995327
+      },
+      {
+        "time": 0.433334,
+        "progress": 0.995327
+      },
+      {
+        "time": 0.450001,
+        "progress": 0.995327
+      },
+      {
+        "time": 0.466667,
+        "progress": 0.995327
+      },
+      {
+        "time": 0.483334,
+        "progress": 1
+      }
+    ],
+    "source": "video-1/quality-push; measured tail shared with quality-push if occluded"
+  },
+  "terms-push": {
+    "duration": 0.500001,
+    "samples": [
+      {
+        "time": 0.0,
+        "progress": 0
+      },
+      {
+        "time": 0.016667,
+        "progress": 0.079439
+      },
+      {
+        "time": 0.033334,
+        "progress": 0.231308
+      },
+      {
+        "time": 0.050001,
+        "progress": 0.439252
+      },
+      {
+        "time": 0.066667,
+        "progress": 0.553738
+      },
+      {
+        "time": 0.083334,
+        "progress": 0.649533
+      },
+      {
+        "time": 0.100001,
+        "progress": 0.726636
+      },
+      {
+        "time": 0.116667,
+        "progress": 0.78972
+      },
+      {
+        "time": 0.133334,
+        "progress": 0.838785
+      },
+      {
+        "time": 0.150001,
+        "progress": 0.878505
+      },
+      {
+        "time": 0.166667,
+        "progress": 0.906542
+      },
+      {
+        "time": 0.183334,
+        "progress": 0.929907
+      },
+      {
+        "time": 0.200001,
+        "progress": 0.946262
+      },
+      {
+        "time": 0.216667,
+        "progress": 0.96028
+      },
+      {
+        "time": 0.233334,
+        "progress": 0.969626
+      },
+      {
+        "time": 0.250001,
+        "progress": 0.976636
+      },
+      {
+        "time": 0.266667,
+        "progress": 0.983645
+      },
+      {
+        "time": 0.283334,
+        "progress": 0.985981
+      },
+      {
+        "time": 0.300001,
+        "progress": 0.990654
+      },
+      {
+        "time": 0.316667,
+        "progress": 0.990654
+      },
+      {
+        "time": 0.333334,
+        "progress": 0.992991
+      },
+      {
+        "time": 0.350001,
+        "progress": 0.995327
+      },
+      {
+        "time": 0.366667,
+        "progress": 0.995327
+      },
+      {
+        "time": 0.383334,
+        "progress": 0.995327
+      },
+      {
+        "time": 0.400001,
+        "progress": 0.995327
+      },
+      {
+        "time": 0.416667,
+        "progress": 0.997664
+      },
+      {
+        "time": 0.433334,
+        "progress": 0.997664
+      },
+      {
+        "time": 0.450001,
+        "progress": 0.997664
+      },
+      {
+        "time": 0.466667,
+        "progress": 0.997664
+      },
+      {
+        "time": 0.483334,
+        "progress": 0.997664
+      },
+      {
+        "time": 0.500001,
+        "progress": 1
+      }
+    ],
+    "source": "video-1/terms-push; measured tail shared with quality-push if occluded"
+  },
+  "articles-push": {
+    "duration": 0.483334,
+    "samples": [
+      {
+        "time": 0.0,
+        "progress": 0
+      },
+      {
+        "time": 0.016667,
+        "progress": 0.114486
+      },
+      {
+        "time": 0.033334,
+        "progress": 0.336449
+      },
+      {
+        "time": 0.050001,
+        "progress": 0.46729
+      },
+      {
+        "time": 0.066667,
+        "progress": 0.577103
+      },
+      {
+        "time": 0.083334,
+        "progress": 0.668224
+      },
+      {
+        "time": 0.100001,
+        "progress": 0.742991
+      },
+      {
+        "time": 0.116667,
+        "progress": 0.803738
+      },
+      {
+        "time": 0.133334,
+        "progress": 0.848131
+      },
+      {
+        "time": 0.150001,
+        "progress": 0.885514
+      },
+      {
+        "time": 0.166667,
+        "progress": 0.913551
+      },
+      {
+        "time": 0.183334,
+        "progress": 0.934579
+      },
+      {
+        "time": 0.200001,
+        "progress": 0.950935
+      },
+      {
+        "time": 0.216667,
+        "progress": 0.962617
+      },
+      {
+        "time": 0.233334,
+        "progress": 0.971963
+      },
+      {
+        "time": 0.250001,
+        "progress": 0.978972
+      },
+      {
+        "time": 0.266667,
+        "progress": 0.983645
+      },
+      {
+        "time": 0.283334,
+        "progress": 0.988318
+      },
+      {
+        "time": 0.300001,
+        "progress": 0.990654
+      },
+      {
+        "time": 0.316667,
+        "progress": 0.990654
+      },
+      {
+        "time": 0.333334,
+        "progress": 0.992991
+      },
+      {
+        "time": 0.350001,
+        "progress": 0.995327
+      },
+      {
+        "time": 0.366667,
+        "progress": 0.995327
+      },
+      {
+        "time": 0.383334,
+        "progress": 0.995327
+      },
+      {
+        "time": 0.400001,
+        "progress": 0.997664
+      },
+      {
+        "time": 0.416667,
+        "progress": 0.997664
+      },
+      {
+        "time": 0.433334,
+        "progress": 0.997664
+      },
+      {
+        "time": 0.450001,
+        "progress": 0.997664
+      },
+      {
+        "time": 0.466667,
+        "progress": 0.997664
+      },
+      {
+        "time": 0.483334,
+        "progress": 1
+      }
+    ],
+    "source": "video-1/articles-push; measured tail shared with quality-push if occluded"
+  },
+  "support-push": {
+    "duration": 0.483334,
+    "samples": [
+      {
+        "time": 0.0,
+        "progress": 0
+      },
+      {
+        "time": 0.016667,
+        "progress": 0.175234
+      },
+      {
+        "time": 0.033334,
+        "progress": 0.390187
+      },
+      {
+        "time": 0.050001,
+        "progress": 0.514019
+      },
+      {
+        "time": 0.066667,
+        "progress": 0.616822
+      },
+      {
+        "time": 0.083334,
+        "progress": 0.700935
+      },
+      {
+        "time": 0.100001,
+        "progress": 0.768692
+      },
+      {
+        "time": 0.116667,
+        "progress": 0.82243
+      },
+      {
+        "time": 0.133334,
+        "progress": 0.864486
+      },
+      {
+        "time": 0.150001,
+        "progress": 0.897196
+      },
+      {
+        "time": 0.166667,
+        "progress": 0.922897
+      },
+      {
+        "time": 0.183334,
+        "progress": 0.941589
+      },
+      {
+        "time": 0.200001,
+        "progress": 0.955607
+      },
+      {
+        "time": 0.216667,
+        "progress": 0.96729
+      },
+      {
+        "time": 0.233334,
+        "progress": 0.974299
+      },
+      {
+        "time": 0.250001,
+        "progress": 0.981308
+      },
+      {
+        "time": 0.266667,
+        "progress": 0.985981
+      },
+      {
+        "time": 0.283334,
+        "progress": 0.988318
+      },
+      {
+        "time": 0.300001,
+        "progress": 0.990654
+      },
+      {
+        "time": 0.316667,
+        "progress": 0.992991
+      },
+      {
+        "time": 0.333334,
+        "progress": 0.992991
+      },
+      {
+        "time": 0.350001,
+        "progress": 0.995327
+      },
+      {
+        "time": 0.366667,
+        "progress": 0.995327
+      },
+      {
+        "time": 0.383334,
+        "progress": 0.995327
+      },
+      {
+        "time": 0.400001,
+        "progress": 0.997664
+      },
+      {
+        "time": 0.416667,
+        "progress": 0.997664
+      },
+      {
+        "time": 0.433334,
+        "progress": 0.997664
+      },
+      {
+        "time": 0.450001,
+        "progress": 0.997664
+      },
+      {
+        "time": 0.466667,
+        "progress": 0.997664
+      },
+      {
+        "time": 0.483334,
+        "progress": 1
+      }
+    ],
+    "source": "video-1/support-push; measured tail shared with quality-push if occluded"
+  },
+  "custom-sheet-open": {
+    "duration": 0.416667,
+    "samples": [
+      {
+        "time": 0.0,
+        "progress": 0
+      },
+      {
+        "time": 0.033334,
+        "progress": 0.090237
+      },
+      {
+        "time": 0.050001,
+        "progress": 0.224852
+      },
+      {
+        "time": 0.066667,
+        "progress": 0.371302
+      },
+      {
+        "time": 0.083334,
+        "progress": 0.486686
+      },
+      {
+        "time": 0.100001,
+        "progress": 0.573964
+      },
+      {
+        "time": 0.116667,
+        "progress": 0.642012
+      },
+      {
+        "time": 0.133334,
+        "progress": 0.698225
+      },
+      {
+        "time": 0.150001,
+        "progress": 0.745562
+      },
+      {
+        "time": 0.166667,
+        "progress": 0.785503
+      },
+      {
+        "time": 0.183334,
+        "progress": 0.819527
+      },
+      {
+        "time": 0.200001,
+        "progress": 0.847633
+      },
+      {
+        "time": 0.216667,
+        "progress": 0.872781
+      },
+      {
+        "time": 0.233334,
+        "progress": 0.89497
+      },
+      {
+        "time": 0.250001,
+        "progress": 0.914201
+      },
+      {
+        "time": 0.266667,
+        "progress": 0.930473
+      },
+      {
+        "time": 0.283334,
+        "progress": 0.943787
+      },
+      {
+        "time": 0.300001,
+        "progress": 0.955621
+      },
+      {
+        "time": 0.316667,
+        "progress": 0.965976
+      },
+      {
+        "time": 0.333334,
+        "progress": 0.974852
+      },
+      {
+        "time": 0.350001,
+        "progress": 0.982249
+      },
+      {
+        "time": 0.366667,
+        "progress": 0.988166
+      },
+      {
+        "time": 0.383334,
+        "progress": 0.994083
+      },
+      {
+        "time": 0.400001,
+        "progress": 0.997041
+      },
+      {
+        "time": 0.416667,
+        "progress": 1
+      }
+    ],
+    "source": "video-1/custom-sheet-open; measured tail shared with quality-push if occluded"
+  },
+  "month-sheet-open": {
+    "duration": 0.416667,
+    "samples": [
+      {
+        "time": 0.0,
+        "progress": 0
+      },
+      {
+        "time": 0.033333,
+        "progress": 0.090643
+      },
+      {
+        "time": 0.05,
+        "progress": 0.225146
+      },
+      {
+        "time": 0.066667,
+        "progress": 0.371345
+      },
+      {
+        "time": 0.083333,
+        "progress": 0.48538
+      },
+      {
+        "time": 0.1,
+        "progress": 0.573099
+      },
+      {
+        "time": 0.116667,
+        "progress": 0.643275
+      },
+      {
+        "time": 0.133333,
+        "progress": 0.69883
+      },
+      {
+        "time": 0.15,
+        "progress": 0.745614
+      },
+      {
+        "time": 0.166667,
+        "progress": 0.783626
+      },
+      {
+        "time": 0.183333,
+        "progress": 0.818713
+      },
+      {
+        "time": 0.2,
+        "progress": 0.847953
+      },
+      {
+        "time": 0.216667,
+        "progress": 0.871345
+      },
+      {
+        "time": 0.233333,
+        "progress": 0.894737
+      },
+      {
+        "time": 0.25,
+        "progress": 0.912281
+      },
+      {
+        "time": 0.266667,
+        "progress": 0.929825
+      },
+      {
+        "time": 0.283333,
+        "progress": 0.944444
+      },
+      {
+        "time": 0.3,
+        "progress": 0.95614
+      },
+      {
+        "time": 0.316667,
+        "progress": 0.964912
+      },
+      {
+        "time": 0.333333,
+        "progress": 0.973684
+      },
+      {
+        "time": 0.35,
+        "progress": 0.982456
+      },
+      {
+        "time": 0.366667,
+        "progress": 0.988304
+      },
+      {
+        "time": 0.383333,
+        "progress": 0.994152
+      },
+      {
+        "time": 0.4,
+        "progress": 0.997076
+      },
+      {
+        "time": 0.416667,
+        "progress": 1
+      }
+    ],
+    "source": "video-1/month-sheet-open; measured tail shared with quality-push if occluded"
+  },
+  "settings-sheet-open": {
+    "duration": 0.418333,
+    "samples": [
+      {
+        "time": 0.0,
+        "progress": 0
+      },
+      {
+        "time": 0.033333,
+        "progress": 0.089947
+      },
+      {
+        "time": 0.05,
+        "progress": 0.224868
+      },
+      {
+        "time": 0.066667,
+        "progress": 0.373016
+      },
+      {
+        "time": 0.083333,
+        "progress": 0.486772
+      },
+      {
+        "time": 0.1,
+        "progress": 0.574074
+      },
+      {
+        "time": 0.116667,
+        "progress": 0.642857
+      },
+      {
+        "time": 0.133333,
+        "progress": 0.698413
+      },
+      {
+        "time": 0.15,
+        "progress": 0.746032
+      },
+      {
+        "time": 0.166667,
+        "progress": 0.785714
+      },
+      {
+        "time": 0.185,
+        "progress": 0.820106
+      },
+      {
+        "time": 0.201667,
+        "progress": 0.849206
+      },
+      {
+        "time": 0.218333,
+        "progress": 0.873016
+      },
+      {
+        "time": 0.235,
+        "progress": 0.896825
+      },
+      {
+        "time": 0.251667,
+        "progress": 0.915344
+      },
+      {
+        "time": 0.268333,
+        "progress": 0.931217
+      },
+      {
+        "time": 0.285,
+        "progress": 0.944444
+      },
+      {
+        "time": 0.301667,
+        "progress": 0.957672
+      },
+      {
+        "time": 0.318333,
+        "progress": 0.968254
+      },
+      {
+        "time": 0.335,
+        "progress": 0.97619
+      },
+      {
+        "time": 0.351667,
+        "progress": 0.984127
+      },
+      {
+        "time": 0.368333,
+        "progress": 0.989418
+      },
+      {
+        "time": 0.385,
+        "progress": 0.994709
+      },
+      {
+        "time": 0.401667,
+        "progress": 0.997354
+      },
+      {
+        "time": 0.418333,
+        "progress": 1
+      }
+    ],
+    "source": "video-1/settings-sheet-open; measured tail shared with quality-push if occluded"
+  },
+  "currency-sheet-open": {
+    "duration": 0.416667,
+    "samples": [
+      {
+        "time": 0.0,
+        "progress": 0
+      },
+      {
+        "time": 0.033334,
+        "progress": 0.091575
+      },
+      {
+        "time": 0.050001,
+        "progress": 0.227106
+      },
+      {
+        "time": 0.066667,
+        "progress": 0.369963
+      },
+      {
+        "time": 0.083334,
+        "progress": 0.487179
+      },
+      {
+        "time": 0.100001,
+        "progress": 0.571429
+      },
+      {
+        "time": 0.116667,
+        "progress": 0.641026
+      },
+      {
+        "time": 0.133334,
+        "progress": 0.699634
+      },
+      {
+        "time": 0.150001,
+        "progress": 0.74359
+      },
+      {
+        "time": 0.166667,
+        "progress": 0.783883
+      },
+      {
+        "time": 0.183334,
+        "progress": 0.81685
+      },
+      {
+        "time": 0.200001,
+        "progress": 0.846154
+      },
+      {
+        "time": 0.216667,
+        "progress": 0.871795
+      },
+      {
+        "time": 0.233334,
+        "progress": 0.893773
+      },
+      {
+        "time": 0.250001,
+        "progress": 0.912088
+      },
+      {
+        "time": 0.266667,
+        "progress": 0.930403
+      },
+      {
+        "time": 0.283334,
+        "progress": 0.945055
+      },
+      {
+        "time": 0.300001,
+        "progress": 0.956044
+      },
+      {
+        "time": 0.316667,
+        "progress": 0.967033
+      },
+      {
+        "time": 0.333334,
+        "progress": 0.974359
+      },
+      {
+        "time": 0.350001,
+        "progress": 0.981685
+      },
+      {
+        "time": 0.366667,
+        "progress": 0.989011
+      },
+      {
+        "time": 0.383334,
+        "progress": 0.992674
+      },
+      {
+        "time": 0.400001,
+        "progress": 0.996337
+      },
+      {
+        "time": 0.416667,
+        "progress": 1
+      }
+    ],
+    "source": "video-1/currency-sheet-open; measured tail shared with quality-push if occluded"
+  },
+  "settings-sheet-open2": {
+    "duration": 0.416667,
+    "samples": [
+      {
+        "time": 0.0,
+        "progress": 0
+      },
+      {
+        "time": 0.033333,
+        "progress": 0.091139
+      },
+      {
+        "time": 0.05,
+        "progress": 0.225316
+      },
+      {
+        "time": 0.066667,
+        "progress": 0.372152
+      },
+      {
+        "time": 0.083333,
+        "progress": 0.486076
+      },
+      {
+        "time": 0.1,
+        "progress": 0.574684
+      },
+      {
+        "time": 0.116667,
+        "progress": 0.643038
+      },
+      {
+        "time": 0.133333,
+        "progress": 0.698734
+      },
+      {
+        "time": 0.15,
+        "progress": 0.746835
+      },
+      {
+        "time": 0.166667,
+        "progress": 0.78481
+      },
+      {
+        "time": 0.183333,
+        "progress": 0.820253
+      },
+      {
+        "time": 0.2,
+        "progress": 0.848101
+      },
+      {
+        "time": 0.216667,
+        "progress": 0.873418
+      },
+      {
+        "time": 0.233333,
+        "progress": 0.896203
+      },
+      {
+        "time": 0.25,
+        "progress": 0.913924
+      },
+      {
+        "time": 0.266667,
+        "progress": 0.931646
+      },
+      {
+        "time": 0.283333,
+        "progress": 0.944304
+      },
+      {
+        "time": 0.3,
+        "progress": 0.956962
+      },
+      {
+        "time": 0.316667,
+        "progress": 0.967089
+      },
+      {
+        "time": 0.333333,
+        "progress": 0.977215
+      },
+      {
+        "time": 0.35,
+        "progress": 0.98481
+      },
+      {
+        "time": 0.366667,
+        "progress": 0.989873
+      },
+      {
+        "time": 0.383333,
+        "progress": 0.994937
+      },
+      {
+        "time": 0.4,
+        "progress": 0.997468
+      },
+      {
+        "time": 0.416667,
+        "progress": 1
+      }
+    ],
+    "source": "video-1/settings-sheet-open2; measured tail shared with quality-push if occluded"
+  },
+  "page-push": {
+    "duration": 0.483334,
+    "samples": [
+      {
+        "time": 0.0,
+        "progress": 0
+      },
+      {
+        "time": 0.016667,
+        "progress": 0.119159
+      },
+      {
+        "time": 0.033334,
+        "progress": 0.341121
+      },
+      {
+        "time": 0.050001,
+        "progress": 0.471963
+      },
+      {
+        "time": 0.066667,
+        "progress": 0.579439
+      },
+      {
+        "time": 0.083334,
+        "progress": 0.672897
+      },
+      {
+        "time": 0.100001,
+        "progress": 0.745327
+      },
+      {
+        "time": 0.116667,
+        "progress": 0.803738
+      },
+      {
+        "time": 0.133334,
+        "progress": 0.850467
+      },
+      {
+        "time": 0.150001,
+        "progress": 0.885514
+      },
+      {
+        "time": 0.166667,
+        "progress": 0.913551
+      },
+      {
+        "time": 0.183334,
+        "progress": 0.934579
+      },
+      {
+        "time": 0.200001,
+        "progress": 0.950935
+      },
+      {
+        "time": 0.216667,
+        "progress": 0.962617
+      },
+      {
+        "time": 0.233334,
+        "progress": 0.971963
+      },
+      {
+        "time": 0.250001,
+        "progress": 0.976636
+      },
+      {
+        "time": 0.266667,
+        "progress": 0.981308
+      },
+      {
+        "time": 0.283334,
+        "progress": 0.985981
+      },
+      {
+        "time": 0.300001,
+        "progress": 0.990654
+      },
+      {
+        "time": 0.316667,
+        "progress": 0.990654
+      },
+      {
+        "time": 0.333334,
+        "progress": 0.992991
+      },
+      {
+        "time": 0.350001,
+        "progress": 0.995327
+      },
+      {
+        "time": 0.366667,
+        "progress": 0.995327
+      },
+      {
+        "time": 0.383334,
+        "progress": 0.995327
+      },
+      {
+        "time": 0.400001,
+        "progress": 0.995327
+      },
+      {
+        "time": 0.416667,
+        "progress": 0.995327
+      },
+      {
+        "time": 0.433334,
+        "progress": 0.995327
+      },
+      {
+        "time": 0.450001,
+        "progress": 0.995327
+      },
+      {
+        "time": 0.466667,
+        "progress": 0.995327
+      },
+      {
+        "time": 0.483334,
+        "progress": 1
+      }
+    ],
+    "source": "video-1/quality-push; measured tail shared with quality-push if occluded"
+  },
+  "sheet-rise": {
+    "duration": 0.416667,
+    "samples": [
+      {
+        "time": 0.0,
+        "progress": 0
+      },
+      {
+        "time": 0.033333,
+        "progress": 0.090643
+      },
+      {
+        "time": 0.05,
+        "progress": 0.225146
+      },
+      {
+        "time": 0.066667,
+        "progress": 0.371345
+      },
+      {
+        "time": 0.083333,
+        "progress": 0.48538
+      },
+      {
+        "time": 0.1,
+        "progress": 0.573099
+      },
+      {
+        "time": 0.116667,
+        "progress": 0.643275
+      },
+      {
+        "time": 0.133333,
+        "progress": 0.69883
+      },
+      {
+        "time": 0.15,
+        "progress": 0.745614
+      },
+      {
+        "time": 0.166667,
+        "progress": 0.783626
+      },
+      {
+        "time": 0.183333,
+        "progress": 0.818713
+      },
+      {
+        "time": 0.2,
+        "progress": 0.847953
+      },
+      {
+        "time": 0.216667,
+        "progress": 0.871345
+      },
+      {
+        "time": 0.233333,
+        "progress": 0.894737
+      },
+      {
+        "time": 0.25,
+        "progress": 0.912281
+      },
+      {
+        "time": 0.266667,
+        "progress": 0.929825
+      },
+      {
+        "time": 0.283333,
+        "progress": 0.944444
+      },
+      {
+        "time": 0.3,
+        "progress": 0.95614
+      },
+      {
+        "time": 0.316667,
+        "progress": 0.964912
+      },
+      {
+        "time": 0.333333,
+        "progress": 0.973684
+      },
+      {
+        "time": 0.35,
+        "progress": 0.982456
+      },
+      {
+        "time": 0.366667,
+        "progress": 0.988304
+      },
+      {
+        "time": 0.383333,
+        "progress": 0.994152
+      },
+      {
+        "time": 0.4,
+        "progress": 0.997076
+      },
+      {
+        "time": 0.416667,
+        "progress": 1
+      }
+    ],
+    "source": "video-1/month-sheet-open; measured tail shared with quality-push if occluded"
+  },
+  "sheet-dim-in": {
+    "duration": 0.2,
+    "samples": [
+      {
+        "time": 0.0,
+        "progress": 0
+      },
+      {
+        "time": 0.033333,
+        "progress": 0.170944
+      },
+      {
+        "time": 0.05,
+        "progress": 0.260599
+      },
+      {
+        "time": 0.066667,
+        "progress": 0.343082
+      },
+      {
+        "time": 0.083333,
+        "progress": 0.425869
+      },
+      {
+        "time": 0.1,
+        "progress": 0.516547
+      },
+      {
+        "time": 0.116667,
+        "progress": 0.600025
+      },
+      {
+        "time": 0.133333,
+        "progress": 0.676227
+      },
+      {
+        "time": 0.15,
+        "progress": 0.760418
+      },
+      {
+        "time": 0.166667,
+        "progress": 0.845019
+      },
+      {
+        "time": 0.183333,
+        "progress": 0.922313
+      },
+      {
+        "time": 0.2,
+        "progress": 1
+      }
+    ],
+    "source": "video-1/month-sheet-open backdrop"
+  },
+  "sheet-dim-out": {
+    "duration": 0.2,
+    "samples": [
+      {
+        "time": 0.0,
+        "progress": 0
+      },
+      {
+        "time": 0.016667,
+        "progress": 0.07575757575757576
+      },
+      {
+        "time": 0.033334,
+        "progress": 0.1590909090909091
+      },
+      {
+        "time": 0.05,
+        "progress": 0.23484848484848486
+      },
+      {
+        "time": 0.066667,
+        "progress": 0.3181818181818182
+      },
+      {
+        "time": 0.083334,
+        "progress": 0.3939393939393939
+      },
+      {
+        "time": 0.1,
+        "progress": 0.48484848484848486
+      },
+      {
+        "time": 0.116667,
+        "progress": 0.5681818181818182
+      },
+      {
+        "time": 0.133334,
+        "progress": 0.6515151515151515
+      },
+      {
+        "time": 0.15,
+        "progress": 0.7348484848484849
+      },
+      {
+        "time": 0.166667,
+        "progress": 0.8333333333333334
+      },
+      {
+        "time": 0.183334,
+        "progress": 0.9166666666666666
+      },
+      {
+        "time": 0.2,
+        "progress": 1
+      }
+    ],
+    "source": "video-1/settings-sheet-close backdrop"
+  },
+  "sheet-fall": {
+    "duration": 0.416667,
+    "samples": [
+      {
+        "time": 0.0,
+        "progress": 0
+      },
+      {
+        "time": 0.033333,
+        "progress": 0.090643
+      },
+      {
+        "time": 0.05,
+        "progress": 0.225146
+      },
+      {
+        "time": 0.066667,
+        "progress": 0.371345
+      },
+      {
+        "time": 0.083333,
+        "progress": 0.48538
+      },
+      {
+        "time": 0.1,
+        "progress": 0.573099
+      },
+      {
+        "time": 0.116667,
+        "progress": 0.643275
+      },
+      {
+        "time": 0.133333,
+        "progress": 0.69883
+      },
+      {
+        "time": 0.15,
+        "progress": 0.745614
+      },
+      {
+        "time": 0.166667,
+        "progress": 0.783626
+      },
+      {
+        "time": 0.183333,
+        "progress": 0.818713
+      },
+      {
+        "time": 0.2,
+        "progress": 0.847953
+      },
+      {
+        "time": 0.216667,
+        "progress": 0.871345
+      },
+      {
+        "time": 0.233333,
+        "progress": 0.894737
+      },
+      {
+        "time": 0.25,
+        "progress": 0.912281
+      },
+      {
+        "time": 0.266667,
+        "progress": 0.929825
+      },
+      {
+        "time": 0.283333,
+        "progress": 0.944444
+      },
+      {
+        "time": 0.3,
+        "progress": 0.95614
+      },
+      {
+        "time": 0.316667,
+        "progress": 0.964912
+      },
+      {
+        "time": 0.333333,
+        "progress": 0.973684
+      },
+      {
+        "time": 0.35,
+        "progress": 0.982456
+      },
+      {
+        "time": 0.366667,
+        "progress": 0.988304
+      },
+      {
+        "time": 0.383333,
+        "progress": 0.994152
+      },
+      {
+        "time": 0.4,
+        "progress": 0.997076
+      },
+      {
+        "time": 0.416667,
+        "progress": 1
+      }
+    ],
+    "source": "video-1/month-sheet-open; measured tail shared with quality-push if occluded"
+  },
+  "tutorial-rise": {
+    "duration": 0.283333,
+    "samples": [
+      {
+        "time": 0.0,
+        "progress": 0.0
+      },
+      {
+        "time": 0.016666,
+        "progress": 0.157962
+      },
+      {
+        "time": 0.033333,
+        "progress": 0.294789
+      },
+      {
+        "time": 0.05,
+        "progress": 0.442745
+      },
+      {
+        "time": 0.066666,
+        "progress": 0.592905
+      },
+      {
+        "time": 0.083333,
+        "progress": 0.718604
+      },
+      {
+        "time": 0.1,
+        "progress": 0.812582
+      },
+      {
+        "time": 0.116666,
+        "progress": 0.872097
+      },
+      {
+        "time": 0.133333,
+        "progress": 0.911022
+      },
+      {
+        "time": 0.15,
+        "progress": 0.938818
+      },
+      {
+        "time": 0.166666,
+        "progress": 0.95828
+      },
+      {
+        "time": 0.183333,
+        "progress": 0.969409
+      },
+      {
+        "time": 0.2,
+        "progress": 0.978871
+      },
+      {
+        "time": 0.216666,
+        "progress": 0.985538
+      },
+      {
+        "time": 0.233333,
+        "progress": 0.995538
+      },
+      {
+        "time": 0.25,
+        "progress": 0.998871
+      },
+      {
+        "time": 0.266666,
+        "progress": 0.998333
+      },
+      {
+        "time": 0.283333,
+        "progress": 1.0
+      }
+    ]
+  },
+  "tutorial-alpha-in": {
+    "duration": 0.283333,
+    "samples": [
+      {
+        "time": 0.0,
+        "progress": 0.0
+      },
+      {
+        "time": 0.016666,
+        "progress": 0.117205
+      },
+      {
+        "time": 0.033333,
+        "progress": 0.272322
+      },
+      {
+        "time": 0.05,
+        "progress": 0.440149
+      },
+      {
+        "time": 0.066666,
+        "progress": 0.59842
+      },
+      {
+        "time": 0.083333,
+        "progress": 0.731866
+      },
+      {
+        "time": 0.1,
+        "progress": 0.819195
+      },
+      {
+        "time": 0.116666,
+        "progress": 0.880502
+      },
+      {
+        "time": 0.133333,
+        "progress": 0.92032
+      },
+      {
+        "time": 0.15,
+        "progress": 0.944882
+      },
+      {
+        "time": 0.166666,
+        "progress": 0.960414
+      },
+      {
+        "time": 0.183333,
+        "progress": 0.976598
+      },
+      {
+        "time": 0.2,
+        "progress": 0.984399
+      },
+      {
+        "time": 0.216666,
+        "progress": 0.992126
+      },
+      {
+        "time": 0.233333,
+        "progress": 1
+      },
+      {
+        "time": 0.25,
+        "progress": 1
+      },
+      {
+        "time": 0.266666,
+        "progress": 1
+      },
+      {
+        "time": 0.283333,
+        "progress": 1.0
+      }
+    ]
+  },
+  "tutorial-scale-in": {
+    "duration": 0.283333,
+    "samples": [
+      {
+        "time": 0.0,
+        "progress": 0.0
+      },
+      {
+        "time": 0.016666,
+        "progress": 0.121622
+      },
+      {
+        "time": 0.033333,
+        "progress": 0.273649
+      },
+      {
+        "time": 0.05,
+        "progress": 0.442568
+      },
+      {
+        "time": 0.066666,
+        "progress": 0.594595
+      },
+      {
+        "time": 0.083333,
+        "progress": 0.72973
+      },
+      {
+        "time": 0.1,
+        "progress": 0.814189
+      },
+      {
+        "time": 0.116666,
+        "progress": 0.881757
+      },
+      {
+        "time": 0.133333,
+        "progress": 0.915541
+      },
+      {
+        "time": 0.15,
+        "progress": 0.932432
+      },
+      {
+        "time": 0.166666,
+        "progress": 0.949324
+      },
+      {
+        "time": 0.183333,
+        "progress": 0.966216
+      },
+      {
+        "time": 0.2,
+        "progress": 0.983108
+      },
+      {
+        "time": 0.216666,
+        "progress": 0.983108
+      },
+      {
+        "time": 0.233333,
+        "progress": 0.983108
+      },
+      {
+        "time": 0.25,
+        "progress": 0.983108
+      },
+      {
+        "time": 0.266666,
+        "progress": 1.0
+      },
+      {
+        "time": 0.283333,
+        "progress": 1.0
+      }
+    ]
+  },
+  "tutorial-fall": {
+    "duration": 0.216666,
+    "samples": [
+      {
+        "time": 0.0,
+        "progress": 0.0
+      },
+      {
+        "time": 0.016666,
+        "progress": 0.151827
+      },
+      {
+        "time": 0.033333,
+        "progress": 0.311988
+      },
+      {
+        "time": 0.05,
+        "progress": 0.468277
+      },
+      {
+        "time": 0.066666,
+        "progress": 0.611771
+      },
+      {
+        "time": 0.083333,
+        "progress": 0.723007
+      },
+      {
+        "time": 0.1,
+        "progress": 0.798651
+      },
+      {
+        "time": 0.116666,
+        "progress": 0.845372
+      },
+      {
+        "time": 0.133333,
+        "progress": 0.875963
+      },
+      {
+        "time": 0.15,
+        "progress": 0.894887
+      },
+      {
+        "time": 0.166666,
+        "progress": 0.90935
+      },
+      {
+        "time": 0.183333,
+        "progress": 0.921016
+      },
+      {
+        "time": 0.2,
+        "progress": 0.927683
+      },
+      {
+        "time": 0.216666,
+        "progress": 1.0
+      }
+    ]
+  },
+  "tutorial-alpha-out": {
+    "duration": 0.216666,
+    "samples": [
+      {
+        "time": 0.0,
+        "progress": 0.0
+      },
+      {
+        "time": 0.016666,
+        "progress": 0.149391
+      },
+      {
+        "time": 0.033333,
+        "progress": 0.307087
+      },
+      {
+        "time": 0.05,
+        "progress": 0.47243
+      },
+      {
+        "time": 0.066666,
+        "progress": 0.631116
+      },
+      {
+        "time": 0.083333,
+        "progress": 0.751269
+      },
+      {
+        "time": 0.1,
+        "progress": 0.835606
+      },
+      {
+        "time": 0.116666,
+        "progress": 0.891578
+      },
+      {
+        "time": 0.133333,
+        "progress": 0.930387
+      },
+      {
+        "time": 0.15,
+        "progress": 0.952878
+      },
+      {
+        "time": 0.166666,
+        "progress": 0.969477
+      },
+      {
+        "time": 0.183333,
+        "progress": 0.977242
+      },
+      {
+        "time": 0.2,
+        "progress": 0.986076
+      },
+      {
+        "time": 0.216666,
+        "progress": 1.0
+      }
+    ]
+  },
+  "tutorial-scale-out": {
+    "duration": 0.216666,
+    "samples": [
+      {
+        "time": 0.0,
+        "progress": 0.0
+      },
+      {
+        "time": 0.016666,
+        "progress": 0.152027
+      },
+      {
+        "time": 0.033333,
+        "progress": 0.304054
+      },
+      {
+        "time": 0.05,
+        "progress": 0.472973
+      },
+      {
+        "time": 0.066666,
+        "progress": 0.625
+      },
+      {
+        "time": 0.083333,
+        "progress": 0.743243
+      },
+      {
+        "time": 0.1,
+        "progress": 0.827703
+      },
+      {
+        "time": 0.116666,
+        "progress": 0.878378
+      },
+      {
+        "time": 0.133333,
+        "progress": 0.912162
+      },
+      {
+        "time": 0.15,
+        "progress": 0.945946
+      },
+      {
+        "time": 0.166666,
+        "progress": 0.962838
+      },
+      {
+        "time": 0.183333,
+        "progress": 0.962838
+      },
+      {
+        "time": 0.2,
+        "progress": 0.962838
+      },
+      {
+        "time": 0.216666,
+        "progress": 1.0
+      }
+    ]
+  },
+  "balance-push": {
+    "duration": 0.4,
+    "samples": [
+      {
+        "time": 0.0,
+        "progress": 0.0
+      },
+      {
+        "time": 0.016667,
+        "progress": 0.16822429906542055
+      },
+      {
+        "time": 0.033333,
+        "progress": 0.38317757009345793
+      },
+      {
+        "time": 0.05,
+        "progress": 0.5093457943925234
+      },
+      {
+        "time": 0.066667,
+        "progress": 0.6121495327102804
+      },
+      {
+        "time": 0.083333,
+        "progress": 0.6962616822429907
+      },
+      {
+        "time": 0.1,
+        "progress": 0.7663551401869159
+      },
+      {
+        "time": 0.116667,
+        "progress": 0.822429906542056
+      },
+      {
+        "time": 0.133333,
+        "progress": 0.8644859813084113
+      },
+      {
+        "time": 0.15,
+        "progress": 0.897196261682243
+      },
+      {
+        "time": 0.166667,
+        "progress": 0.9205607476635514
+      },
+      {
+        "time": 0.183333,
+        "progress": 0.9392523364485982
+      },
+      {
+        "time": 0.2,
+        "progress": 0.9579439252336449
+      },
+      {
+        "time": 0.216667,
+        "progress": 0.9672897196261683
+      },
+      {
+        "time": 0.233333,
+        "progress": 0.9719626168224299
+      },
+      {
+        "time": 0.25,
+        "progress": 0.9813084112149533
+      },
+      {
+        "time": 0.266667,
+        "progress": 0.985981308411215
+      },
+      {
+        "time": 0.283333,
+        "progress": 0.9906542056074766
+      },
+      {
+        "time": 0.3,
+        "progress": 0.9906542056074766
+      },
+      {
+        "time": 0.316667,
+        "progress": 0.9953271028037384
+      },
+      {
+        "time": 0.333333,
+        "progress": 0.9953271028037384
+      },
+      {
+        "time": 0.35,
+        "progress": 0.9953271028037384
+      },
+      {
+        "time": 0.366667,
+        "progress": 0.9953271028037384
+      },
+      {
+        "time": 0.383333,
+        "progress": 0.9953271028037384
+      },
+      {
+        "time": 0.4,
+        "progress": 1.0
+      }
+    ]
+  },
+  "videos-push": {
+    "duration": 0.416666,
+    "samples": [
+      {
+        "time": 0.0,
+        "progress": 0.0
+      },
+      {
+        "time": 0.016666,
+        "progress": 0.04205607476635514
+      },
+      {
+        "time": 0.033333,
+        "progress": 0.19626168224299065
+      },
+      {
+        "time": 0.05,
+        "progress": 0.411214953271028
+      },
+      {
+        "time": 0.066666,
+        "progress": 0.5280373831775701
+      },
+      {
+        "time": 0.083333,
+        "progress": 0.6308411214953271
+      },
+      {
+        "time": 0.1,
+        "progress": 0.7149532710280374
+      },
+      {
+        "time": 0.116666,
+        "progress": 0.780373831775701
+      },
+      {
+        "time": 0.133333,
+        "progress": 0.8317757009345794
+      },
+      {
+        "time": 0.15,
+        "progress": 0.8691588785046729
+      },
+      {
+        "time": 0.166666,
+        "progress": 0.9018691588785047
+      },
+      {
+        "time": 0.183333,
+        "progress": 0.9252336448598131
+      },
+      {
+        "time": 0.2,
+        "progress": 0.9439252336448598
+      },
+      {
+        "time": 0.216666,
+        "progress": 0.9579439252336449
+      },
+      {
+        "time": 0.233333,
+        "progress": 0.9672897196261683
+      },
+      {
+        "time": 0.25,
+        "progress": 0.9766355140186916
+      },
+      {
+        "time": 0.266666,
+        "progress": 0.9813084112149533
+      },
+      {
+        "time": 0.283333,
+        "progress": 0.985981308411215
+      },
+      {
+        "time": 0.3,
+        "progress": 0.9906542056074766
+      },
+      {
+        "time": 0.316666,
+        "progress": 0.9906542056074766
+      },
+      {
+        "time": 0.333333,
+        "progress": 0.9953271028037384
+      },
+      {
+        "time": 0.35,
+        "progress": 0.9953271028037384
+      },
+      {
+        "time": 0.366666,
+        "progress": 0.9953271028037384
+      },
+      {
+        "time": 0.383333,
+        "progress": 0.9953271028037384
+      },
+      {
+        "time": 0.4,
+        "progress": 0.9953271028037384
+      },
+      {
+        "time": 0.416666,
+        "progress": 1.0
+      }
+    ]
+  },
+  "page-pop": {
+    "duration": 0.4,
+    "samples": [
+      {
+        "time": 0.0,
+        "progress": 0.0
+      },
+      {
+        "time": 0.016667,
+        "progress": 0.09345794392523364
+      },
+      {
+        "time": 0.033333,
+        "progress": 0.09345794392523364
+      },
+      {
+        "time": 0.05,
+        "progress": 0.3177570093457944
+      },
+      {
+        "time": 0.066667,
+        "progress": 0.4532710280373832
+      },
+      {
+        "time": 0.083333,
+        "progress": 0.5654205607476636
+      },
+      {
+        "time": 0.1,
+        "progress": 0.6588785046728972
+      },
+      {
+        "time": 0.116667,
+        "progress": 0.7383177570093458
+      },
+      {
+        "time": 0.133333,
+        "progress": 0.7990654205607477
+      },
+      {
+        "time": 0.15,
+        "progress": 0.8457943925233645
+      },
+      {
+        "time": 0.166667,
+        "progress": 0.8785046728971962
+      },
+      {
+        "time": 0.183333,
+        "progress": 0.9112149532710281
+      },
+      {
+        "time": 0.2,
+        "progress": 0.9299065420560748
+      },
+      {
+        "time": 0.216667,
+        "progress": 0.9485981308411215
+      },
+      {
+        "time": 0.233333,
+        "progress": 0.9626168224299065
+      },
+      {
+        "time": 0.25,
+        "progress": 0.9719626168224299
+      },
+      {
+        "time": 0.266667,
+        "progress": 0.9813084112149533
+      },
+      {
+        "time": 0.283333,
+        "progress": 0.985981308411215
+      },
+      {
+        "time": 0.3,
+        "progress": 0.9906542056074766
+      },
+      {
+        "time": 0.316667,
+        "progress": 0.9906542056074766
+      },
+      {
+        "time": 0.333333,
+        "progress": 0.9953271028037384
+      },
+      {
+        "time": 0.35,
+        "progress": 0.9953271028037384
+      },
+      {
+        "time": 0.366667,
+        "progress": 0.9953271028037384
+      },
+      {
+        "time": 0.383333,
+        "progress": 1.0
+      },
+      {
+        "time": 0.4,
+        "progress": 1.0
+      }
+    ]
+  },
+  "video-sheet-open": {
+    "duration": 0.416667,
+    "samples": [
+      {
+        "time": 0.0,
+        "progress": 0.0
+      },
+      {
+        "time": 0.033333,
+        "progress": 0.09090909090909091
+      },
+      {
+        "time": 0.05,
+        "progress": 0.22377622377622378
+      },
+      {
+        "time": 0.066667,
+        "progress": 0.3706293706293706
+      },
+      {
+        "time": 0.083333,
+        "progress": 0.486013986013986
+      },
+      {
+        "time": 0.1,
+        "progress": 0.5734265734265734
+      },
+      {
+        "time": 0.116667,
+        "progress": 0.6433566433566433
+      },
+      {
+        "time": 0.133333,
+        "progress": 0.6993006993006993
+      },
+      {
+        "time": 0.15,
+        "progress": 0.7447552447552448
+      },
+      {
+        "time": 0.166667,
+        "progress": 0.7867132867132867
+      },
+      {
+        "time": 0.183333,
+        "progress": 0.8181818181818182
+      },
+      {
+        "time": 0.2,
+        "progress": 0.8496503496503497
+      },
+      {
+        "time": 0.216667,
+        "progress": 0.8741258741258742
+      },
+      {
+        "time": 0.233333,
+        "progress": 0.8951048951048951
+      },
+      {
+        "time": 0.25,
+        "progress": 0.916083916083916
+      },
+      {
+        "time": 0.266667,
+        "progress": 0.9300699300699301
+      },
+      {
+        "time": 0.283333,
+        "progress": 0.9440559440559441
+      },
+      {
+        "time": 0.3,
+        "progress": 0.958041958041958
+      },
+      {
+        "time": 0.316667,
+        "progress": 0.9685314685314685
+      },
+      {
+        "time": 0.333333,
+        "progress": 0.9755244755244755
+      },
+      {
+        "time": 0.35,
+        "progress": 0.986013986013986
+      },
+      {
+        "time": 0.366667,
+        "progress": 0.9895104895104895
+      },
+      {
+        "time": 0.383333,
+        "progress": 0.9965034965034965
+      },
+      {
+        "time": 0.4,
+        "progress": 1
+      },
+      {
+        "time": 0.416667,
+        "progress": 1.0
+      }
+    ]
+  },
+  "video-sheet-close": {
+    "duration": 0.216667,
+    "samples": [
+      {
+        "time": 0.0,
+        "progress": 0.0
+      },
+      {
+        "time": 0.016667,
+        "progress": 0.02097902097902098
+      },
+      {
+        "time": 0.033334,
+        "progress": 0.09090909090909091
+      },
+      {
+        "time": 0.05,
+        "progress": 0.22377622377622378
+      },
+      {
+        "time": 0.066667,
+        "progress": 0.3706293706293706
+      },
+      {
+        "time": 0.083334,
+        "progress": 0.486013986013986
+      },
+      {
+        "time": 0.1,
+        "progress": 0.5734265734265734
+      },
+      {
+        "time": 0.116667,
+        "progress": 0.6433566433566433
+      },
+      {
+        "time": 0.133334,
+        "progress": 0.6993006993006993
+      },
+      {
+        "time": 0.15,
+        "progress": 0.7447552447552448
+      },
+      {
+        "time": 0.166667,
+        "progress": 0.7867132867132867
+      },
+      {
+        "time": 0.183334,
+        "progress": 0.8181818181818182
+      },
+      {
+        "time": 0.216667,
+        "progress": 1.0
+      }
+    ]
+  },
+  "balance-menu-open": {
+    "duration": 0.333333,
+    "samples": [
+      {
+        "time": 0,
+        "progress": 0
+      },
+      {
+        "time": 0.016666,
+        "progress": 0.21641791044776118
+      },
+      {
+        "time": 0.033333,
+        "progress": 0.7014925373134329
+      },
+      {
+        "time": 0.05,
+        "progress": 0.7313432835820896
+      },
+      {
+        "time": 0.066666,
+        "progress": 0.8134328358208955
+      },
+      {
+        "time": 0.083333,
+        "progress": 0.8582089552238806
+      },
+      {
+        "time": 0.1,
+        "progress": 0.9029850746268657
+      },
+      {
+        "time": 0.116666,
+        "progress": 0.9328358208955224
+      },
+      {
+        "time": 0.133333,
+        "progress": 0.9552238805970149
+      },
+      {
+        "time": 0.15,
+        "progress": 0.9701492537313433
+      },
+      {
+        "time": 0.166666,
+        "progress": 0.9776119402985075
+      },
+      {
+        "time": 0.183333,
+        "progress": 0.9850746268656716
+      },
+      {
+        "time": 0.2,
+        "progress": 0.9925373134328358
+      },
+      {
+        "time": 0.216666,
+        "progress": 0.9925373134328358
+      },
+      {
+        "time": 0.233333,
+        "progress": 0.9925373134328358
+      },
+      {
+        "time": 0.25,
+        "progress": 1
+      },
+      {
+        "time": 0.266666,
+        "progress": 1
+      },
+      {
+        "time": 0.283333,
+        "progress": 1
+      },
+      {
+        "time": 0.3,
+        "progress": 1
+      },
+      {
+        "time": 0.316666,
+        "progress": 1
+      },
+      {
+        "time": 0.333333,
+        "progress": 1
+      }
+    ]
+  },
+  "balance-menu-close": {
+    "duration": 0.25,
+    "samples": [
+      {
+        "time": 0,
+        "progress": 0
+      },
+      {
+        "time": 0.016667,
+        "progress": 0.022388059701492536
+      },
+      {
+        "time": 0.033334,
+        "progress": 0.13432835820895522
+      },
+      {
+        "time": 0.05,
+        "progress": 0.2835820895522388
+      },
+      {
+        "time": 0.066667,
+        "progress": 0.43283582089552236
+      },
+      {
+        "time": 0.083334,
+        "progress": 0.5597014925373134
+      },
+      {
+        "time": 0.1,
+        "progress": 0.6791044776119403
+      },
+      {
+        "time": 0.116667,
+        "progress": 0.7611940298507462
+      },
+      {
+        "time": 0.133334,
+        "progress": 0.8208955223880597
+      },
+      {
+        "time": 0.15,
+        "progress": 0.8731343283582089
+      },
+      {
+        "time": 0.166667,
+        "progress": 0.9029850746268657
+      },
+      {
+        "time": 0.183334,
+        "progress": 0.9328358208955224
+      },
+      {
+        "time": 0.2,
+        "progress": 0.9552238805970149
+      },
+      {
+        "time": 0.216667,
+        "progress": 0.9626865671641791
+      },
+      {
+        "time": 0.25,
+        "progress": 1
+      }
+    ]
+  },
+  "setup-push": {
+    "duration": 0.5,
+    "samples": [
+      {
+        "time": 0.0,
+        "progress": 0.0
+      },
+      {
+        "time": 0.016667,
+        "progress": 0.121495
+      },
+      {
+        "time": 0.033334,
+        "progress": 0.345794
+      },
+      {
+        "time": 0.05,
+        "progress": 0.471963
+      },
+      {
+        "time": 0.066667,
+        "progress": 0.584112
+      },
+      {
+        "time": 0.083334,
+        "progress": 0.672897
+      },
+      {
+        "time": 0.1,
+        "progress": 0.747664
+      },
+      {
+        "time": 0.116667,
+        "progress": 0.803738
+      },
+      {
+        "time": 0.133334,
+        "progress": 0.850467
+      },
+      {
+        "time": 0.15,
+        "progress": 0.88785
+      },
+      {
+        "time": 0.166667,
+        "progress": 0.913551
+      },
+      {
+        "time": 0.183334,
+        "progress": 0.934579
+      },
+      {
+        "time": 0.2,
+        "progress": 0.948598
+      },
+      {
+        "time": 0.216667,
+        "progress": 0.962617
+      },
+      {
+        "time": 0.233334,
+        "progress": 0.971963
+      },
+      {
+        "time": 0.25,
+        "progress": 0.976636
+      },
+      {
+        "time": 0.266667,
+        "progress": 0.981308
+      },
+      {
+        "time": 0.283334,
+        "progress": 0.985981
+      },
+      {
+        "time": 0.3,
+        "progress": 0.990654
+      },
+      {
+        "time": 0.316667,
+        "progress": 0.990654
+      },
+      {
+        "time": 0.333334,
+        "progress": 0.992991
+      },
+      {
+        "time": 0.35,
+        "progress": 0.995327
+      },
+      {
+        "time": 0.366667,
+        "progress": 0.995327
+      },
+      {
+        "time": 0.383334,
+        "progress": 0.995327
+      },
+      {
+        "time": 0.4,
+        "progress": 0.995327
+      },
+      {
+        "time": 0.416667,
+        "progress": 0.995327
+      },
+      {
+        "time": 0.433334,
+        "progress": 0.995327
+      },
+      {
+        "time": 0.45,
+        "progress": 0.995327
+      },
+      {
+        "time": 0.466667,
+        "progress": 0.995327
+      },
+      {
+        "time": 0.483334,
+        "progress": 0.995327
+      },
+      {
+        "time": 0.5,
+        "progress": 1.0
+      }
+    ],
+    "metadata": {
+      "source": "video-2",
+      "absolute_start_pts": 1.733333,
+      "measurement": "Flat white incoming-pane left edge at 428x926; native pixels = points*3",
+      "pixel_uncertainty_points": 1,
+      "outgoing_parallax_factor": 0.3,
+      "outgoing_measured_samples": [
+        {
+          "time": 0.0,
+          "x": 0,
+          "match_error": 0.011
+        },
+        {
+          "time": 0.016667,
+          "x": -16,
+          "match_error": 1.21
+        },
+        {
+          "time": 0.033334,
+          "x": -44,
+          "match_error": 9.448
+        },
+        {
+          "time": 0.05,
+          "x": -61,
+          "match_error": 1.776
+        },
+        {
+          "time": 0.066667,
+          "x": -75,
+          "match_error": 2.068
+        },
+        {
+          "time": 0.083334,
+          "x": -87,
+          "match_error": 9.608
+        },
+        {
+          "time": 0.1,
+          "x": -96,
+          "match_error": 3.678
+        },
+        {
+          "time": 0.116667,
+          "x": -103,
+          "match_error": 8.091
+        },
+        {
+          "time": 0.133334,
+          "x": -109,
+          "match_error": 5.017
+        },
+        {
+          "time": 0.15,
+          "x": -114,
+          "match_error": 6.048
+        }
+      ],
+      "continuous_corner_radius": 53.333333,
+      "corner_evidence": "native-002.png f88, native-003.png f90; fit ignores AA-sensitive first source row",
+      "outgoing_dimmer_final_alpha": 0.1
+    }
+  },
+  "document-push": {
+    "duration": 0.466666,
+    "samples": [
+      {
+        "time": 0.0,
+        "progress": 0.0
+      },
+      {
+        "time": 0.016666,
+        "progress": 0.161215
+      },
+      {
+        "time": 0.033333,
+        "progress": 0.378505
+      },
+      {
+        "time": 0.05,
+        "progress": 0.502336
+      },
+      {
+        "time": 0.066666,
+        "progress": 0.607477
+      },
+      {
+        "time": 0.083333,
+        "progress": 0.693925
+      },
+      {
+        "time": 0.1,
+        "progress": 0.764019
+      },
+      {
+        "time": 0.116666,
+        "progress": 0.817757
+      },
+      {
+        "time": 0.133333,
+        "progress": 0.86215
+      },
+      {
+        "time": 0.15,
+        "progress": 0.89486
+      },
+      {
+        "time": 0.166666,
+        "progress": 0.920561
+      },
+      {
+        "time": 0.183333,
+        "progress": 0.939252
+      },
+      {
+        "time": 0.2,
+        "progress": 0.953271
+      },
+      {
+        "time": 0.216666,
+        "progress": 0.964953
+      },
+      {
+        "time": 0.233333,
+        "progress": 0.974299
+      },
+      {
+        "time": 0.25,
+        "progress": 0.981308
+      },
+      {
+        "time": 0.266666,
+        "progress": 0.985981
+      },
+      {
+        "time": 0.283333,
+        "progress": 0.988318
+      },
+      {
+        "time": 0.3,
+        "progress": 0.990654
+      },
+      {
+        "time": 0.316666,
+        "progress": 0.992991
+      },
+      {
+        "time": 0.333333,
+        "progress": 0.992991
+      },
+      {
+        "time": 0.35,
+        "progress": 0.995327
+      },
+      {
+        "time": 0.366666,
+        "progress": 0.995327
+      },
+      {
+        "time": 0.383333,
+        "progress": 0.995327
+      },
+      {
+        "time": 0.4,
+        "progress": 0.997664
+      },
+      {
+        "time": 0.416666,
+        "progress": 0.997664
+      },
+      {
+        "time": 0.433333,
+        "progress": 0.997664
+      },
+      {
+        "time": 0.45,
+        "progress": 0.997664
+      },
+      {
+        "time": 0.466666,
+        "progress": 1.0
+      }
+    ],
+    "metadata": {
+      "source": "video-2",
+      "absolute_start_pts": 6.766667,
+      "measurement": "Flat white incoming-pane left edge at 428x926; native pixels = points*3",
+      "pixel_uncertainty_points": 1,
+      "outgoing_parallax_factor": 0.3,
+      "outgoing_measured_samples": [
+        {
+          "time": 0.0,
+          "x": 0,
+          "match_error": 0.011
+        },
+        {
+          "time": 0.016666,
+          "x": -21,
+          "match_error": 4.304
+        },
+        {
+          "time": 0.033333,
+          "x": -49,
+          "match_error": 7.323
+        },
+        {
+          "time": 0.05,
+          "x": -65,
+          "match_error": 9.176
+        },
+        {
+          "time": 0.066666,
+          "x": -78,
+          "match_error": 1.547
+        },
+        {
+          "time": 0.083333,
+          "x": -89,
+          "match_error": 1.714
+        },
+        {
+          "time": 0.1,
+          "x": -98,
+          "match_error": 3.019
+        },
+        {
+          "time": 0.116666,
+          "x": -105,
+          "match_error": 2.556
+        },
+        {
+          "time": 0.133333,
+          "x": -110,
+          "match_error": 9.766
+        }
+      ],
+      "continuous_corner_radius": 53.333333,
+      "corner_evidence": "native-002.png f88, native-003.png f90; fit ignores AA-sensitive first source row",
+      "outgoing_dimmer_final_alpha": 0.1
+    }
+  },
+  "country-open": {
+    "duration": 0.568333,
+    "samples": [
+      {
+        "time": 0,
+        "progress": 0
+      },
+      {
+        "time": 0.033333,
+        "progress": 0.293413
+      },
+      {
+        "time": 0.051666,
+        "progress": 0.435928
+      },
+      {
+        "time": 0.068333,
+        "progress": 0.568862
+      },
+      {
+        "time": 0.085,
+        "progress": 0.671856
+      },
+      {
+        "time": 0.101666,
+        "progress": 0.758084
+      },
+      {
+        "time": 0.118333,
+        "progress": 0.823952
+      },
+      {
+        "time": 0.135,
+        "progress": 0.870659
+      },
+      {
+        "time": 0.151666,
+        "progress": 0.911377
+      },
+      {
+        "time": 0.168333,
+        "progress": 0.935329
+      },
+      {
+        "time": 0.185,
+        "progress": 0.954491
+      },
+      {
+        "time": 0.201666,
+        "progress": 0.967665
+      },
+      {
+        "time": 0.218333,
+        "progress": 0.977246
+      },
+      {
+        "time": 0.235,
+        "progress": 0.983234
+      },
+      {
+        "time": 0.251666,
+        "progress": 0.989222
+      },
+      {
+        "time": 0.268333,
+        "progress": 0.992814
+      },
+      {
+        "time": 0.285,
+        "progress": 0.994012
+      },
+      {
+        "time": 0.301666,
+        "progress": 0.996407
+      },
+      {
+        "time": 0.318333,
+        "progress": 0.997605
+      },
+      {
+        "time": 0.335,
+        "progress": 0.997605
+      },
+      {
+        "time": 0.351666,
+        "progress": 0.998802
+      },
+      {
+        "time": 0.368333,
+        "progress": 0.998802
+      },
+      {
+        "time": 0.385,
+        "progress": 0.998802
+      },
+      {
+        "time": 0.401666,
+        "progress": 1.0
+      },
+      {
+        "time": 0.418333,
+        "progress": 1.0
+      },
+      {
+        "time": 0.435,
+        "progress": 1.0
+      },
+      {
+        "time": 0.451666,
+        "progress": 1.0
+      },
+      {
+        "time": 0.468333,
+        "progress": 1.0
+      },
+      {
+        "time": 0.485,
+        "progress": 1.0
+      },
+      {
+        "time": 0.501666,
+        "progress": 1.0
+      },
+      {
+        "time": 0.518333,
+        "progress": 1.0
+      },
+      {
+        "time": 0.535,
+        "progress": 1.0
+      },
+      {
+        "time": 0.551666,
+        "progress": 1.0
+      },
+      {
+        "time": 0.568333,
+        "progress": 1
+      }
+    ],
+    "metadata": {
+      "source": "video-2",
+      "first_changed_pts": 12.516667,
+      "last_static_pts": 12.466667,
+      "onset_interval": [
+        12.466667,
+        12.516667
+      ],
+      "resting_sheet_top_points": 91,
+      "first_reliable_header_match_pts": 12.55,
+      "unobserved_early_geometry": "Initial offscreen/partial header points are omitted. t=0 is the first changed source sample, not a claimed input-event timestamp. Production linearly interpolates the occluded prefix; root may reuse the common recorded rise prefix.",
+      "measurement": "Native header ink template. Rejected fallback 542 values never enter these samples."
+    }
+  },
+  "exit-open": {
+    "duration": 0.566667,
+    "samples": [
+      {
+        "time": 0,
+        "progress": 0
+      },
+      {
+        "time": 0.05,
+        "progress": 0.477997
+      },
+      {
+        "time": 0.066667,
+        "progress": 0.596358
+      },
+      {
+        "time": 0.083334,
+        "progress": 0.699545
+      },
+      {
+        "time": 0.1,
+        "progress": 0.77997
+      },
+      {
+        "time": 0.116667,
+        "progress": 0.837633
+      },
+      {
+        "time": 0.133334,
+        "progress": 0.883156
+      },
+      {
+        "time": 0.15,
+        "progress": 0.91654
+      },
+      {
+        "time": 0.166667,
+        "progress": 0.939302
+      },
+      {
+        "time": 0.183334,
+        "progress": 0.957511
+      },
+      {
+        "time": 0.2,
+        "progress": 0.971168
+      },
+      {
+        "time": 0.216667,
+        "progress": 0.978756
+      },
+      {
+        "time": 0.233334,
+        "progress": 0.984825
+      },
+      {
+        "time": 0.25,
+        "progress": 0.989378
+      },
+      {
+        "time": 0.266667,
+        "progress": 0.992413
+      },
+      {
+        "time": 0.283334,
+        "progress": 0.995448
+      },
+      {
+        "time": 0.3,
+        "progress": 0.996965
+      },
+      {
+        "time": 0.316667,
+        "progress": 0.996965
+      },
+      {
+        "time": 0.333334,
+        "progress": 0.998483
+      },
+      {
+        "time": 0.35,
+        "progress": 0.998483
+      },
+      {
+        "time": 0.366667,
+        "progress": 0.998483
+      },
+      {
+        "time": 0.383334,
+        "progress": 1.0
+      },
+      {
+        "time": 0.4,
+        "progress": 1.0
+      },
+      {
+        "time": 0.416667,
+        "progress": 1.0
+      },
+      {
+        "time": 0.433334,
+        "progress": 1.0
+      },
+      {
+        "time": 0.45,
+        "progress": 1.0
+      },
+      {
+        "time": 0.466667,
+        "progress": 1.0
+      },
+      {
+        "time": 0.483334,
+        "progress": 1.0
+      },
+      {
+        "time": 0.5,
+        "progress": 1.0
+      },
+      {
+        "time": 0.516667,
+        "progress": 1.0
+      },
+      {
+        "time": 0.533334,
+        "progress": 1.0
+      },
+      {
+        "time": 0.55,
+        "progress": 1.0
+      },
+      {
+        "time": 0.566667,
+        "progress": 1
+      }
+    ],
+    "metadata": {
+      "source": "video-2",
+      "first_changed_pts": 46.253333,
+      "last_static_pts": 46.203333,
+      "onset_interval": [
+        46.203333,
+        46.253333
+      ],
+      "resting_sheet_top_points": 267,
+      "first_reliable_header_match_pts": 46.303333,
+      "unobserved_early_geometry": "Initial offscreen/partial header points are omitted. t=0 is the first changed source sample, not a claimed input-event timestamp. Production linearly interpolates the occluded prefix; root may reuse the common recorded rise prefix.",
+      "measurement": "Native header ink template. Rejected fallback 542 values never enter these samples."
+    }
+  },
+  "country-close": {
+    "duration": 0.233333,
+    "samples": [
+      {
+        "time": 0.0,
+        "progress": 0
+      },
+      {
+        "time": 0.016666,
+        "progress": 0.392814
+      },
+      {
+        "time": 0.033333,
+        "progress": 0.392814
+      },
+      {
+        "time": 0.05,
+        "progress": 0.419162
+      },
+      {
+        "time": 0.066666,
+        "progress": 0.54012
+      },
+      {
+        "time": 0.083333,
+        "progress": 0.65988
+      },
+      {
+        "time": 0.1,
+        "progress": 0.75
+      },
+      {
+        "time": 0.116666,
+        "progress": 0.8125
+      },
+      {
+        "time": 0.133333,
+        "progress": 0.859375
+      },
+      {
+        "time": 0.15,
+        "progress": 0.898438
+      },
+      {
+        "time": 0.166666,
+        "progress": 0.929688
+      },
+      {
+        "time": 0.183333,
+        "progress": 0.953125
+      },
+      {
+        "time": 0.2,
+        "progress": 0.96875
+      },
+      {
+        "time": 0.216666,
+        "progress": 0.976562
+      },
+      {
+        "time": 0.233333,
+        "progress": 1
+      }
+    ],
+    "metadata": {
+      "source": "video-2",
+      "last_static_pts": 31.601667,
+      "first_changed_pts": 31.618333,
+      "direct_position_observed_until": 31.685,
+      "tail_proxy_pts": [
+        31.701667,
+        31.718333,
+        31.735,
+        31.751667,
+        31.768333,
+        31.785,
+        31.801667,
+        31.818333,
+        31.835
+      ],
+      "tail_method": "Measured scrim luminance converted CoreMedia709 to sRGB; normalized fade is used after the country title is offscreen. This is a declared proxy, not a direct sheet-position measurement. It differs by 5–10 points from direct positions near the overlap.",
+      "no_static_542_fallback": true
+    }
+  },
+  "exit-close": {
+    "duration": 0.233333,
+    "samples": [
+      {
+        "time": 0.0,
+        "progress": 0
+      },
+      {
+        "time": 0.016666,
+        "progress": 0.392814
+      },
+      {
+        "time": 0.033333,
+        "progress": 0.392814
+      },
+      {
+        "time": 0.05,
+        "progress": 0.419162
+      },
+      {
+        "time": 0.066666,
+        "progress": 0.54012
+      },
+      {
+        "time": 0.083333,
+        "progress": 0.65988
+      },
+      {
+        "time": 0.1,
+        "progress": 0.75
+      },
+      {
+        "time": 0.116666,
+        "progress": 0.8125
+      },
+      {
+        "time": 0.133333,
+        "progress": 0.859375
+      },
+      {
+        "time": 0.15,
+        "progress": 0.898438
+      },
+      {
+        "time": 0.166666,
+        "progress": 0.929688
+      },
+      {
+        "time": 0.183333,
+        "progress": 0.953125
+      },
+      {
+        "time": 0.2,
+        "progress": 0.96875
+      },
+      {
+        "time": 0.216666,
+        "progress": 0.976562
+      },
+      {
+        "time": 0.233333,
+        "progress": 1
+      }
+    ],
+    "metadata": {
+      "source": "recorded-country-dismiss-reuse",
+      "observed_for_exit_sheet": false,
+      "reason": "Neither X nor Retour a la verification is activated in video2. The observed Envoyer et quitter action pops the entire document page horizontally. Reusing the measured country dismissal is an explicit implementation choice for the unrecorded secondary exit path."
+    }
+  },
+  "setup-toast-in": {
+    "duration": 0.15,
+    "samples": [
+      {
+        "time": 0.0,
+        "progress": 0
+      },
+      {
+        "time": 0.033333,
+        "progress": 0.090909
+      },
+      {
+        "time": 0.05,
+        "progress": 0.305785
+      },
+      {
+        "time": 0.066667,
+        "progress": 0.545455
+      },
+      {
+        "time": 0.083333,
+        "progress": 0.743802
+      },
+      {
+        "time": 0.1,
+        "progress": 0.884298
+      },
+      {
+        "time": 0.116667,
+        "progress": 0.966942
+      },
+      {
+        "time": 0.133333,
+        "progress": 1
+      },
+      {
+        "time": 0.15,
+        "progress": 1
+      }
+    ],
+    "metadata": {
+      "source": "video-2",
+      "last_blank_pts": 50.62,
+      "first_visible_pts": 50.653333,
+      "fully_rendered_pts": 50.77,
+      "onset_interval": [
+        50.62,
+        50.653333
+      ],
+      "zoom_from": 0.8,
+      "zoom_to": 1,
+      "zoom_evidence": "Caption painted width 477/522/544/573/575 native px at 50.670/.686667/.703333/.753333/.770; center remains y127.",
+      "geometry_points": {
+        "center": [
+          214,
+          127
+        ],
+        "size": [
+          250,
+          48
+        ],
+        "corner_radius": 15.333333
+      },
+      "colors_sRGB": {
+        "background": "525252",
+        "caption": "F6F6F6",
+        "check": "0BE09C"
+      },
+      "production_delay_from_submit_disabled": 0.2,
+      "production_delay_to_page_pop": 1.016667
+    }
+  },
+  "chart-update": {
+    "duration": 0.3,
+    "samples": [
+      {
+        "time": 0.0,
+        "progress": 0
+      },
+      {
+        "time": 0.005,
+        "progress": 0.04917129629629646
+      },
+      {
+        "time": 0.01,
+        "progress": 0.09670370370370374
+      },
+      {
+        "time": 0.015,
+        "progress": 0.1426250000000001
+      },
+      {
+        "time": 0.02,
+        "progress": 0.1869629629629629
+      },
+      {
+        "time": 0.025,
+        "progress": 0.22974537037037046
+      },
+      {
+        "time": 0.03,
+        "progress": 0.2709999999999999
+      },
+      {
+        "time": 0.035,
+        "progress": 0.31075462962962974
+      },
+      {
+        "time": 0.04,
+        "progress": 0.3490370370370369
+      },
+      {
+        "time": 0.045,
+        "progress": 0.3858750000000001
+      },
+      {
+        "time": 0.05,
+        "progress": 0.42129629629629617
+      },
+      {
+        "time": 0.055,
+        "progress": 0.4553287037037037
+      },
+      {
+        "time": 0.06,
+        "progress": 0.4879999999999999
+      },
+      {
+        "time": 0.065,
+        "progress": 0.519337962962963
+      },
+      {
+        "time": 0.07,
+        "progress": 0.5493703703703705
+      },
+      {
+        "time": 0.075,
+        "progress": 0.578125
+      },
+      {
+        "time": 0.08,
+        "progress": 0.6056296296296295
+      },
+      {
+        "time": 0.085,
+        "progress": 0.631912037037037
+      },
+      {
+        "time": 0.09,
+        "progress": 0.657
+      },
+      {
+        "time": 0.095,
+        "progress": 0.6809212962962963
+      },
+      {
+        "time": 0.1,
+        "progress": 0.7037037037037036
+      },
+      {
+        "time": 0.105,
+        "progress": 0.725375
+      },
+      {
+        "time": 0.11,
+        "progress": 0.7459629629629629
+      },
+      {
+        "time": 0.115,
+        "progress": 0.7654953703703703
+      },
+      {
+        "time": 0.12,
+        "progress": 0.784
+      },
+      {
+        "time": 0.125,
+        "progress": 0.8015046296296298
+      },
+      {
+        "time": 0.13,
+        "progress": 0.8180370370370371
+      },
+      {
+        "time": 0.135,
+        "progress": 0.833625
+      },
+      {
+        "time": 0.14,
+        "progress": 0.8482962962962963
+      },
+      {
+        "time": 0.145,
+        "progress": 0.8620787037037038
+      },
+      {
+        "time": 0.15,
+        "progress": 0.875
+      },
+      {
+        "time": 0.155,
+        "progress": 0.887087962962963
+      },
+      {
+        "time": 0.16,
+        "progress": 0.8983703703703704
+      },
+      {
+        "time": 0.165,
+        "progress": 0.908875
+      },
+      {
+        "time": 0.17,
+        "progress": 0.9186296296296296
+      },
+      {
+        "time": 0.175,
+        "progress": 0.9276620370370371
+      },
+      {
+        "time": 0.18,
+        "progress": 0.9359999999999999
+      },
+      {
+        "time": 0.185,
+        "progress": 0.9436712962962963
+      },
+      {
+        "time": 0.19,
+        "progress": 0.9507037037037037
+      },
+      {
+        "time": 0.195,
+        "progress": 0.957125
+      },
+      {
+        "time": 0.2,
+        "progress": 0.9629629629629629
+      },
+      {
+        "time": 0.205,
+        "progress": 0.9682453703703704
+      },
+      {
+        "time": 0.21,
+        "progress": 0.973
+      },
+      {
+        "time": 0.215,
+        "progress": 0.9772546296296296
+      },
+      {
+        "time": 0.22,
+        "progress": 0.981037037037037
+      },
+      {
+        "time": 0.225,
+        "progress": 0.984375
+      },
+      {
+        "time": 0.23,
+        "progress": 0.9872962962962963
+      },
+      {
+        "time": 0.235,
+        "progress": 0.9898287037037037
+      },
+      {
+        "time": 0.24,
+        "progress": 0.992
+      },
+      {
+        "time": 0.245,
+        "progress": 0.993837962962963
+      },
+      {
+        "time": 0.25,
+        "progress": 0.9953703703703703
+      },
+      {
+        "time": 0.255,
+        "progress": 0.996625
+      },
+      {
+        "time": 0.26,
+        "progress": 0.9976296296296296
+      },
+      {
+        "time": 0.265,
+        "progress": 0.9984120370370371
+      },
+      {
+        "time": 0.27,
+        "progress": 0.999
+      },
+      {
+        "time": 0.275,
+        "progress": 0.9994212962962963
+      },
+      {
+        "time": 0.28,
+        "progress": 0.9997037037037036
+      },
+      {
+        "time": 0.285,
+        "progress": 0.999875
+      },
+      {
+        "time": 0.29,
+        "progress": 0.9999629629629629
+      },
+      {
+        "time": 0.295,
+        "progress": 0.9999953703703703
+      },
+      {
+        "time": 0.3,
+        "progress": 1
+      }
+    ],
+    "source": "video-3/chart-year-month-rects.json; fitted cubic-out, 0.300 s"
+  },
+  "chart-tooltip": {
+    "duration": 0.2,
+    "samples": [
+      {
+        "time": 0.0,
+        "progress": 0.0
+      },
+      {
+        "time": 0.0016666666666666668,
+        "progress": 0.02479224537037028
+      },
+      {
+        "time": 0.0033333333333333335,
+        "progress": 0.04917129629629646
+      },
+      {
+        "time": 0.005,
+        "progress": 0.07314062500000007
+      },
+      {
+        "time": 0.006666666666666667,
+        "progress": 0.09670370370370374
+      },
+      {
+        "time": 0.008333333333333333,
+        "progress": 0.11986400462962954
+      },
+      {
+        "time": 0.01,
+        "progress": 0.1426250000000001
+      },
+      {
+        "time": 0.011666666666666667,
+        "progress": 0.1649901620370371
+      },
+      {
+        "time": 0.013333333333333334,
+        "progress": 0.1869629629629629
+      },
+      {
+        "time": 0.015,
+        "progress": 0.2085468749999999
+      },
+      {
+        "time": 0.016666666666666666,
+        "progress": 0.22974537037037046
+      },
+      {
+        "time": 0.018333333333333333,
+        "progress": 0.2505619212962963
+      },
+      {
+        "time": 0.02,
+        "progress": 0.2709999999999999
+      },
+      {
+        "time": 0.021666666666666667,
+        "progress": 0.29106307870370385
+      },
+      {
+        "time": 0.023333333333333334,
+        "progress": 0.31075462962962974
+      },
+      {
+        "time": 0.025,
+        "progress": 0.330078125
+      },
+      {
+        "time": 0.02666666666666667,
+        "progress": 0.3490370370370369
+      },
+      {
+        "time": 0.028333333333333332,
+        "progress": 0.3676348379629628
+      },
+      {
+        "time": 0.03,
+        "progress": 0.3858750000000001
+      },
+      {
+        "time": 0.03166666666666667,
+        "progress": 0.40376099537037036
+      },
+      {
+        "time": 0.03333333333333333,
+        "progress": 0.42129629629629617
+      },
+      {
+        "time": 0.035,
+        "progress": 0.43848437500000004
+      },
+      {
+        "time": 0.03666666666666667,
+        "progress": 0.4553287037037037
+      },
+      {
+        "time": 0.03833333333333333,
+        "progress": 0.4718327546296296
+      },
+      {
+        "time": 0.04,
+        "progress": 0.4879999999999999
+      },
+      {
+        "time": 0.041666666666666664,
+        "progress": 0.5038339120370371
+      },
+      {
+        "time": 0.043333333333333335,
+        "progress": 0.519337962962963
+      },
+      {
+        "time": 0.045,
+        "progress": 0.5345156249999999
+      },
+      {
+        "time": 0.04666666666666667,
+        "progress": 0.5493703703703705
+      },
+      {
+        "time": 0.04833333333333333,
+        "progress": 0.5639056712962964
+      },
+      {
+        "time": 0.05,
+        "progress": 0.578125
+      },
+      {
+        "time": 0.051666666666666666,
+        "progress": 0.5920318287037036
+      },
+      {
+        "time": 0.05333333333333334,
+        "progress": 0.6056296296296295
+      },
+      {
+        "time": 0.055,
+        "progress": 0.6189218750000001
+      },
+      {
+        "time": 0.056666666666666664,
+        "progress": 0.631912037037037
+      },
+      {
+        "time": 0.058333333333333334,
+        "progress": 0.644603587962963
+      },
+      {
+        "time": 0.06,
+        "progress": 0.657
+      },
+      {
+        "time": 0.06166666666666667,
+        "progress": 0.6691047453703705
+      },
+      {
+        "time": 0.06333333333333334,
+        "progress": 0.6809212962962963
+      },
+      {
+        "time": 0.065,
+        "progress": 0.6924531249999999
+      },
+      {
+        "time": 0.06666666666666667,
+        "progress": 0.7037037037037036
+      },
+      {
+        "time": 0.06833333333333333,
+        "progress": 0.7146765046296296
+      },
+      {
+        "time": 0.07,
+        "progress": 0.725375
+      },
+      {
+        "time": 0.07166666666666667,
+        "progress": 0.735802662037037
+      },
+      {
+        "time": 0.07333333333333333,
+        "progress": 0.7459629629629629
+      },
+      {
+        "time": 0.075,
+        "progress": 0.755859375
+      },
+      {
+        "time": 0.07666666666666666,
+        "progress": 0.7654953703703703
+      },
+      {
+        "time": 0.07833333333333334,
+        "progress": 0.7748744212962962
+      },
+      {
+        "time": 0.08,
+        "progress": 0.784
+      },
+      {
+        "time": 0.08166666666666667,
+        "progress": 0.7928755787037037
+      },
+      {
+        "time": 0.08333333333333333,
+        "progress": 0.8015046296296298
+      },
+      {
+        "time": 0.085,
+        "progress": 0.809890625
+      },
+      {
+        "time": 0.08666666666666667,
+        "progress": 0.8180370370370371
+      },
+      {
+        "time": 0.08833333333333333,
+        "progress": 0.8259473379629629
+      },
+      {
+        "time": 0.09,
+        "progress": 0.833625
+      },
+      {
+        "time": 0.09166666666666666,
+        "progress": 0.8410734953703702
+      },
+      {
+        "time": 0.09333333333333334,
+        "progress": 0.8482962962962963
+      },
+      {
+        "time": 0.095,
+        "progress": 0.855296875
+      },
+      {
+        "time": 0.09666666666666666,
+        "progress": 0.8620787037037038
+      },
+      {
+        "time": 0.09833333333333333,
+        "progress": 0.8686452546296297
+      },
+      {
+        "time": 0.1,
+        "progress": 0.875
+      },
+      {
+        "time": 0.10166666666666667,
+        "progress": 0.881146412037037
+      },
+      {
+        "time": 0.10333333333333333,
+        "progress": 0.887087962962963
+      },
+      {
+        "time": 0.105,
+        "progress": 0.892828125
+      },
+      {
+        "time": 0.10666666666666667,
+        "progress": 0.8983703703703704
+      },
+      {
+        "time": 0.10833333333333334,
+        "progress": 0.9037181712962963
+      },
+      {
+        "time": 0.11,
+        "progress": 0.908875
+      },
+      {
+        "time": 0.11166666666666666,
+        "progress": 0.9138443287037037
+      },
+      {
+        "time": 0.11333333333333333,
+        "progress": 0.9186296296296296
+      },
+      {
+        "time": 0.115,
+        "progress": 0.9232343749999999
+      },
+      {
+        "time": 0.11666666666666667,
+        "progress": 0.9276620370370371
+      },
+      {
+        "time": 0.11833333333333333,
+        "progress": 0.931916087962963
+      },
+      {
+        "time": 0.12,
+        "progress": 0.9359999999999999
+      },
+      {
+        "time": 0.12166666666666667,
+        "progress": 0.9399172453703704
+      },
+      {
+        "time": 0.12333333333333334,
+        "progress": 0.9436712962962963
+      },
+      {
+        "time": 0.125,
+        "progress": 0.947265625
+      },
+      {
+        "time": 0.12666666666666668,
+        "progress": 0.9507037037037037
+      },
+      {
+        "time": 0.12833333333333333,
+        "progress": 0.9539890046296297
+      },
+      {
+        "time": 0.13,
+        "progress": 0.957125
+      },
+      {
+        "time": 0.13166666666666665,
+        "progress": 0.9601151620370371
+      },
+      {
+        "time": 0.13333333333333333,
+        "progress": 0.9629629629629629
+      },
+      {
+        "time": 0.135,
+        "progress": 0.965671875
+      },
+      {
+        "time": 0.13666666666666666,
+        "progress": 0.9682453703703704
+      },
+      {
+        "time": 0.13833333333333334,
+        "progress": 0.9706869212962963
+      },
+      {
+        "time": 0.14,
+        "progress": 0.973
+      },
+      {
+        "time": 0.14166666666666666,
+        "progress": 0.9751880787037037
+      },
+      {
+        "time": 0.14333333333333334,
+        "progress": 0.9772546296296296
+      },
+      {
+        "time": 0.145,
+        "progress": 0.979203125
+      },
+      {
+        "time": 0.14666666666666667,
+        "progress": 0.981037037037037
+      },
+      {
+        "time": 0.14833333333333334,
+        "progress": 0.982759837962963
+      },
+      {
+        "time": 0.15,
+        "progress": 0.984375
+      },
+      {
+        "time": 0.15166666666666667,
+        "progress": 0.9858859953703704
+      },
+      {
+        "time": 0.15333333333333332,
+        "progress": 0.9872962962962963
+      },
+      {
+        "time": 0.155,
+        "progress": 0.988609375
+      },
+      {
+        "time": 0.15666666666666668,
+        "progress": 0.9898287037037037
+      },
+      {
+        "time": 0.15833333333333333,
+        "progress": 0.9909577546296297
+      },
+      {
+        "time": 0.16,
+        "progress": 0.992
+      },
+      {
+        "time": 0.16166666666666665,
+        "progress": 0.992958912037037
+      },
+      {
+        "time": 0.16333333333333333,
+        "progress": 0.993837962962963
+      },
+      {
+        "time": 0.165,
+        "progress": 0.994640625
+      },
+      {
+        "time": 0.16666666666666666,
+        "progress": 0.9953703703703703
+      },
+      {
+        "time": 0.16833333333333333,
+        "progress": 0.9960306712962963
+      },
+      {
+        "time": 0.17,
+        "progress": 0.996625
+      },
+      {
+        "time": 0.17166666666666666,
+        "progress": 0.9971568287037037
+      },
+      {
+        "time": 0.17333333333333334,
+        "progress": 0.9976296296296296
+      },
+      {
+        "time": 0.175,
+        "progress": 0.998046875
+      },
+      {
+        "time": 0.17666666666666667,
+        "progress": 0.9984120370370371
+      },
+      {
+        "time": 0.17833333333333334,
+        "progress": 0.9987285879629629
+      },
+      {
+        "time": 0.18,
+        "progress": 0.999
+      },
+      {
+        "time": 0.18166666666666667,
+        "progress": 0.9992297453703703
+      },
+      {
+        "time": 0.18333333333333332,
+        "progress": 0.9994212962962963
+      },
+      {
+        "time": 0.185,
+        "progress": 0.999578125
+      },
+      {
+        "time": 0.18666666666666668,
+        "progress": 0.9997037037037036
+      },
+      {
+        "time": 0.18833333333333332,
+        "progress": 0.9998015046296296
+      },
+      {
+        "time": 0.19,
+        "progress": 0.999875
+      },
+      {
+        "time": 0.19166666666666668,
+        "progress": 0.9999276620370371
+      },
+      {
+        "time": 0.19333333333333333,
+        "progress": 0.9999629629629629
+      },
+      {
+        "time": 0.195,
+        "progress": 0.999984375
+      },
+      {
+        "time": 0.19666666666666666,
+        "progress": 0.9999953703703703
+      },
+      {
+        "time": 0.19833333333333333,
+        "progress": 0.9999994212962963
+      },
+      {
+        "time": 0.2,
+        "progress": 1.0
+      }
+    ],
+    "source": "ScreenRecording_11-14-2026 21-02-27_1.MP4; touch source78s, isolated day change79.672–79.872; cubic-out200ms; native border observed210→236px"
+  },
+  "chart-tooltip-reflow": {
+    "duration": 0.3,
+    "samples": [
+      {
+        "time": 0,
+        "progress": 0
+      },
+      {
+        "time": 0.016667,
+        "progress": 0.22510822510822512
+      },
+      {
+        "time": 0.033333,
+        "progress": 0.42207792207792205
+      },
+      {
+        "time": 0.05,
+        "progress": 0.5714285714285714
+      },
+      {
+        "time": 0.066667,
+        "progress": 0.7012987012987013
+      },
+      {
+        "time": 0.083333,
+        "progress": 0.8051948051948052
+      },
+      {
+        "time": 0.116667,
+        "progress": 0.9004329004329005
+      },
+      {
+        "time": 0.133333,
+        "progress": 0.9242424242424242
+      },
+      {
+        "time": 0.15,
+        "progress": 0.9437229437229437
+      },
+      {
+        "time": 0.166667,
+        "progress": 0.961038961038961
+      },
+      {
+        "time": 0.183333,
+        "progress": 0.974025974025974
+      },
+      {
+        "time": 0.2,
+        "progress": 0.9826839826839827
+      },
+      {
+        "time": 0.216667,
+        "progress": 0.9891774891774892
+      },
+      {
+        "time": 0.233333,
+        "progress": 0.9956709956709957
+      },
+      {
+        "time": 0.25,
+        "progress": 0.9978354978354979
+      },
+      {
+        "time": 0.266667,
+        "progress": 0.9978354978354979
+      },
+      {
+        "time": 0.283333,
+        "progress": 1
+      },
+      {
+        "time": 0.3,
+        "progress": 1
+      }
+    ],
+    "source": "ScreenRecording_11-14-2026 21-02-27_1.MP4; native PTS104.740–105.040, tooltip separator left border; clipping reconstructs initialx−22±1px"
+  },
+  "tutorial-page": {
+    "duration": 0.3,
+    "samples": [
+      {
+        "time": 0.0,
+        "progress": 0
+      },
+      {
+        "time": 0.005,
+        "progress": 0.04917129629629646
+      },
+      {
+        "time": 0.01,
+        "progress": 0.09670370370370374
+      },
+      {
+        "time": 0.015,
+        "progress": 0.1426250000000001
+      },
+      {
+        "time": 0.02,
+        "progress": 0.1869629629629629
+      },
+      {
+        "time": 0.025,
+        "progress": 0.22974537037037046
+      },
+      {
+        "time": 0.03,
+        "progress": 0.2709999999999999
+      },
+      {
+        "time": 0.035,
+        "progress": 0.31075462962962974
+      },
+      {
+        "time": 0.04,
+        "progress": 0.3490370370370369
+      },
+      {
+        "time": 0.045,
+        "progress": 0.3858750000000001
+      },
+      {
+        "time": 0.05,
+        "progress": 0.42129629629629617
+      },
+      {
+        "time": 0.055,
+        "progress": 0.4553287037037037
+      },
+      {
+        "time": 0.06,
+        "progress": 0.4879999999999999
+      },
+      {
+        "time": 0.065,
+        "progress": 0.519337962962963
+      },
+      {
+        "time": 0.07,
+        "progress": 0.5493703703703705
+      },
+      {
+        "time": 0.075,
+        "progress": 0.578125
+      },
+      {
+        "time": 0.08,
+        "progress": 0.6056296296296295
+      },
+      {
+        "time": 0.085,
+        "progress": 0.631912037037037
+      },
+      {
+        "time": 0.09,
+        "progress": 0.657
+      },
+      {
+        "time": 0.095,
+        "progress": 0.6809212962962963
+      },
+      {
+        "time": 0.1,
+        "progress": 0.7037037037037036
+      },
+      {
+        "time": 0.105,
+        "progress": 0.725375
+      },
+      {
+        "time": 0.11,
+        "progress": 0.7459629629629629
+      },
+      {
+        "time": 0.115,
+        "progress": 0.7654953703703703
+      },
+      {
+        "time": 0.12,
+        "progress": 0.784
+      },
+      {
+        "time": 0.125,
+        "progress": 0.8015046296296298
+      },
+      {
+        "time": 0.13,
+        "progress": 0.8180370370370371
+      },
+      {
+        "time": 0.135,
+        "progress": 0.833625
+      },
+      {
+        "time": 0.14,
+        "progress": 0.8482962962962963
+      },
+      {
+        "time": 0.145,
+        "progress": 0.8620787037037038
+      },
+      {
+        "time": 0.15,
+        "progress": 0.875
+      },
+      {
+        "time": 0.155,
+        "progress": 0.887087962962963
+      },
+      {
+        "time": 0.16,
+        "progress": 0.8983703703703704
+      },
+      {
+        "time": 0.165,
+        "progress": 0.908875
+      },
+      {
+        "time": 0.17,
+        "progress": 0.9186296296296296
+      },
+      {
+        "time": 0.175,
+        "progress": 0.9276620370370371
+      },
+      {
+        "time": 0.18,
+        "progress": 0.9359999999999999
+      },
+      {
+        "time": 0.185,
+        "progress": 0.9436712962962963
+      },
+      {
+        "time": 0.19,
+        "progress": 0.9507037037037037
+      },
+      {
+        "time": 0.195,
+        "progress": 0.957125
+      },
+      {
+        "time": 0.2,
+        "progress": 0.9629629629629629
+      },
+      {
+        "time": 0.205,
+        "progress": 0.9682453703703704
+      },
+      {
+        "time": 0.21,
+        "progress": 0.973
+      },
+      {
+        "time": 0.215,
+        "progress": 0.9772546296296296
+      },
+      {
+        "time": 0.22,
+        "progress": 0.981037037037037
+      },
+      {
+        "time": 0.225,
+        "progress": 0.984375
+      },
+      {
+        "time": 0.23,
+        "progress": 0.9872962962962963
+      },
+      {
+        "time": 0.235,
+        "progress": 0.9898287037037037
+      },
+      {
+        "time": 0.24,
+        "progress": 0.992
+      },
+      {
+        "time": 0.245,
+        "progress": 0.993837962962963
+      },
+      {
+        "time": 0.25,
+        "progress": 0.9953703703703703
+      },
+      {
+        "time": 0.255,
+        "progress": 0.996625
+      },
+      {
+        "time": 0.26,
+        "progress": 0.9976296296296296
+      },
+      {
+        "time": 0.265,
+        "progress": 0.9984120370370371
+      },
+      {
+        "time": 0.27,
+        "progress": 0.999
+      },
+      {
+        "time": 0.275,
+        "progress": 0.9994212962962963
+      },
+      {
+        "time": 0.28,
+        "progress": 0.9997037037037036
+      },
+      {
+        "time": 0.285,
+        "progress": 0.999875
+      },
+      {
+        "time": 0.29,
+        "progress": 0.9999629629629629
+      },
+      {
+        "time": 0.295,
+        "progress": 0.9999953703703703
+      },
+      {
+        "time": 0.3,
+        "progress": 1
+      }
+    ],
+    "source": "video-3/chart-year-month-rects.json; fitted cubic-out, 0.300 s"
+  },
+  "home-push": {
+    "duration": 0.483334,
+    "samples": [
+      {
+        "time": 0.0,
+        "progress": 0
+      },
+      {
+        "time": 0.016667,
+        "progress": 0.119159
+      },
+      {
+        "time": 0.033334,
+        "progress": 0.341121
+      },
+      {
+        "time": 0.050001,
+        "progress": 0.471963
+      },
+      {
+        "time": 0.066667,
+        "progress": 0.579439
+      },
+      {
+        "time": 0.083334,
+        "progress": 0.672897
+      },
+      {
+        "time": 0.100001,
+        "progress": 0.745327
+      },
+      {
+        "time": 0.116667,
+        "progress": 0.803738
+      },
+      {
+        "time": 0.133334,
+        "progress": 0.850467
+      },
+      {
+        "time": 0.150001,
+        "progress": 0.885514
+      },
+      {
+        "time": 0.166667,
+        "progress": 0.913551
+      },
+      {
+        "time": 0.183334,
+        "progress": 0.934579
+      },
+      {
+        "time": 0.200001,
+        "progress": 0.950935
+      },
+      {
+        "time": 0.216667,
+        "progress": 0.962617
+      },
+      {
+        "time": 0.233334,
+        "progress": 0.971963
+      },
+      {
+        "time": 0.250001,
+        "progress": 0.976636
+      },
+      {
+        "time": 0.266667,
+        "progress": 0.981308
+      },
+      {
+        "time": 0.283334,
+        "progress": 0.985981
+      },
+      {
+        "time": 0.300001,
+        "progress": 0.990654
+      },
+      {
+        "time": 0.316667,
+        "progress": 0.990654
+      },
+      {
+        "time": 0.333334,
+        "progress": 0.992991
+      },
+      {
+        "time": 0.350001,
+        "progress": 0.995327
+      },
+      {
+        "time": 0.366667,
+        "progress": 0.995327
+      },
+      {
+        "time": 0.383334,
+        "progress": 0.995327
+      },
+      {
+        "time": 0.400001,
+        "progress": 0.995327
+      },
+      {
+        "time": 0.416667,
+        "progress": 0.995327
+      },
+      {
+        "time": 0.433334,
+        "progress": 0.995327
+      },
+      {
+        "time": 0.450001,
+        "progress": 0.995327
+      },
+      {
+        "time": 0.466667,
+        "progress": 0.995327
+      },
+      {
+        "time": 0.483334,
+        "progress": 1
+      }
+    ],
+    "source": "video-1/quality-push; measured tail shared with quality-push if occluded"
+  },
+  "currency-open": {
+    "duration": 0.416667,
+    "samples": [
+      {
+        "time": 0.0,
+        "progress": 0
+      },
+      {
+        "time": 0.033334,
+        "progress": 0.091575
+      },
+      {
+        "time": 0.050001,
+        "progress": 0.227106
+      },
+      {
+        "time": 0.066667,
+        "progress": 0.369963
+      },
+      {
+        "time": 0.083334,
+        "progress": 0.487179
+      },
+      {
+        "time": 0.100001,
+        "progress": 0.571429
+      },
+      {
+        "time": 0.116667,
+        "progress": 0.641026
+      },
+      {
+        "time": 0.133334,
+        "progress": 0.699634
+      },
+      {
+        "time": 0.150001,
+        "progress": 0.74359
+      },
+      {
+        "time": 0.166667,
+        "progress": 0.783883
+      },
+      {
+        "time": 0.183334,
+        "progress": 0.81685
+      },
+      {
+        "time": 0.200001,
+        "progress": 0.846154
+      },
+      {
+        "time": 0.216667,
+        "progress": 0.871795
+      },
+      {
+        "time": 0.233334,
+        "progress": 0.893773
+      },
+      {
+        "time": 0.250001,
+        "progress": 0.912088
+      },
+      {
+        "time": 0.266667,
+        "progress": 0.930403
+      },
+      {
+        "time": 0.283334,
+        "progress": 0.945055
+      },
+      {
+        "time": 0.300001,
+        "progress": 0.956044
+      },
+      {
+        "time": 0.316667,
+        "progress": 0.967033
+      },
+      {
+        "time": 0.333334,
+        "progress": 0.974359
+      },
+      {
+        "time": 0.350001,
+        "progress": 0.981685
+      },
+      {
+        "time": 0.366667,
+        "progress": 0.989011
+      },
+      {
+        "time": 0.383334,
+        "progress": 0.992674
+      },
+      {
+        "time": 0.400001,
+        "progress": 0.996337
+      },
+      {
+        "time": 0.416667,
+        "progress": 1
+      }
+    ],
+    "source": "video-1/currency-sheet-open; measured tail shared with quality-push if occluded"
+  },
+  "currency-close": {
+    "duration": 0.416667,
+    "samples": [
+      {
+        "time": 0.0,
+        "progress": 0
+      },
+      {
+        "time": 0.033333,
+        "progress": 0.090643
+      },
+      {
+        "time": 0.05,
+        "progress": 0.225146
+      },
+      {
+        "time": 0.066667,
+        "progress": 0.371345
+      },
+      {
+        "time": 0.083333,
+        "progress": 0.48538
+      },
+      {
+        "time": 0.1,
+        "progress": 0.573099
+      },
+      {
+        "time": 0.116667,
+        "progress": 0.643275
+      },
+      {
+        "time": 0.133333,
+        "progress": 0.69883
+      },
+      {
+        "time": 0.15,
+        "progress": 0.745614
+      },
+      {
+        "time": 0.166667,
+        "progress": 0.783626
+      },
+      {
+        "time": 0.183333,
+        "progress": 0.818713
+      },
+      {
+        "time": 0.2,
+        "progress": 0.847953
+      },
+      {
+        "time": 0.216667,
+        "progress": 0.871345
+      },
+      {
+        "time": 0.233333,
+        "progress": 0.894737
+      },
+      {
+        "time": 0.25,
+        "progress": 0.912281
+      },
+      {
+        "time": 0.266667,
+        "progress": 0.929825
+      },
+      {
+        "time": 0.283333,
+        "progress": 0.944444
+      },
+      {
+        "time": 0.3,
+        "progress": 0.95614
+      },
+      {
+        "time": 0.316667,
+        "progress": 0.964912
+      },
+      {
+        "time": 0.333333,
+        "progress": 0.973684
+      },
+      {
+        "time": 0.35,
+        "progress": 0.982456
+      },
+      {
+        "time": 0.366667,
+        "progress": 0.988304
+      },
+      {
+        "time": 0.383333,
+        "progress": 0.994152
+      },
+      {
+        "time": 0.4,
+        "progress": 0.997076
+      },
+      {
+        "time": 0.416667,
+        "progress": 1
+      }
+    ],
+    "source": "video-1/month-sheet-open; measured tail shared with quality-push if occluded"
+  },
+  "performance-push17pm": {
+    "duration": 0.533333333,
+    "samples": [
+      {
+        "time": 0.0,
+        "progress": 0.0
+      },
+      {
+        "time": 0.016666667,
+        "progress": 0.151515151515
+      },
+      {
+        "time": 0.033333333,
+        "progress": 0.151515151515
+      },
+      {
+        "time": 0.05,
+        "progress": 0.370454545455
+      },
+      {
+        "time": 0.066666667,
+        "progress": 0.496212121212
+      },
+      {
+        "time": 0.083333333,
+        "progress": 0.648484848485
+      },
+      {
+        "time": 0.1,
+        "progress": 0.690151515152
+      },
+      {
+        "time": 0.116666667,
+        "progress": 0.790151515152
+      },
+      {
+        "time": 0.133333333,
+        "progress": 0.839393939394
+      },
+      {
+        "time": 0.15,
+        "progress": 0.859848484848
+      },
+      {
+        "time": 0.166666667,
+        "progress": 0.893939393939
+      },
+      {
+        "time": 0.183333333,
+        "progress": 0.930303030303
+      },
+      {
+        "time": 0.2,
+        "progress": 0.940151515152
+      },
+      {
+        "time": 0.216666667,
+        "progress": 0.955303030303
+      },
+      {
+        "time": 0.233333333,
+        "progress": 0.966666666667
+      },
+      {
+        "time": 0.25,
+        "progress": 0.978787878788
+      },
+      {
+        "time": 0.266666667,
+        "progress": 0.981818181818
+      },
+      {
+        "time": 0.283333333,
+        "progress": 0.986363636364
+      },
+      {
+        "time": 0.3,
+        "progress": 0.990151515152
+      },
+      {
+        "time": 0.316666667,
+        "progress": 0.992424242424
+      },
+      {
+        "time": 0.333333333,
+        "progress": 0.993939393939
+      },
+      {
+        "time": 0.35,
+        "progress": 0.995454545455
+      },
+      {
+        "time": 0.366666667,
+        "progress": 0.997727272727
+      },
+      {
+        "time": 0.383333333,
+        "progress": 0.997727272727
+      },
+      {
+        "time": 0.4,
+        "progress": 0.997727272727
+      },
+      {
+        "time": 0.416666667,
+        "progress": 0.998484848485
+      },
+      {
+        "time": 0.433333333,
+        "progress": 0.998484848485
+      },
+      {
+        "time": 0.45,
+        "progress": 0.998484848485
+      },
+      {
+        "time": 0.466666667,
+        "progress": 0.999242424242
+      },
+      {
+        "time": 0.483333333,
+        "progress": 0.999242424242
+      },
+      {
+        "time": 0.5,
+        "progress": 0.999242424242
+      },
+      {
+        "time": 0.516666667,
+        "progress": 0.999242424242
+      },
+      {
+        "time": 0.533333333,
+        "progress": 1.0
+      }
+    ],
+    "source": "iPhone17ProMax video2 ScreenRecording_11-19-2026 00-52-32_1.MP4; native1320px whitepageleft edge y288..311; zero laststationary100.626666667, firstmotion100.643333333, firstfull101.160000000; unmodified33sourceframes, no touch inverse fit."
+  }
+}

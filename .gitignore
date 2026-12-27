@@ -1,0 +1,10 @@
+build*/
+verification/*
+!verification/VALIDATION.md
+!verification/validation-summary.json
+RewardsDashboard-iPhone.zip
+*.xcuserstate
+xcuserdata/
+.DS_Store
+__pycache__/
+*.pyc

@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleDisplayName</key>
+	<string>TikTok</string>
+	<key>CFBundleExecutable</key>
+	<string>$(EXECUTABLE_NAME)</string>
+	<key>CFBundleIdentifier</key>
+	<string>$(PRODUCT_BUNDLE_IDENTIFIER)</string>
+	<key>CFBundleName</key>
+	<string>TikTok</string>
+	<key>CFBundlePackageType</key>
+	<string>APPL</string>
+	<key>CFBundleShortVersionString</key>
+	<string>1.0</string>
+	<key>CFBundleVersion</key>
+	<string>1</string>
+	<key>LSRequiresIPhoneOS</key>
+	<true/>
+	<key>UIAppFonts</key>
+	<array>
+		<string>TikTokSans12pt-Bold.ttf</string>
+		<string>TikTokSans12pt-Medium.ttf</string>
+		<string>TikTokSans12pt-Regular.ttf</string>
+		<string>TikTokSans12pt-SemiBold.ttf</string>
+		<string>TikTokSans16pt-Bold.ttf</string>
+		<string>TikTokSans16pt-Medium.ttf</string>
+		<string>TikTokSans16pt-Regular.ttf</string>
+		<string>TikTokSans16pt-SemiBold.ttf</string>
+		<string>TikTokSans36pt-Bold.ttf</string>
+		<string>TikTokSans36pt-Medium.ttf</string>
+		<string>TikTokSans36pt-Regular.ttf</string>
+		<string>TikTokSans36pt-SemiBold.ttf</string>
+	</array>
+	<key>UIApplicationSceneManifest</key>
+	<dict>
+		<key>UIApplicationSupportsMultipleScenes</key>
+		<false/>
+	</dict>
+	<key>UILaunchScreen</key>
+	<dict/>
+	<key>UIStatusBarHidden</key>
+	<false/>
+	<key>UISupportedInterfaceOrientations</key>
+	<array>
+		<string>UIInterfaceOrientationPortrait</string>
+	</array>
+	<key>UIViewControllerBasedStatusBarAppearance</key>
+	<true/>
+</dict>
+</plist>
