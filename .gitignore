@@ -1,7 +1,7 @@
 build*/
 verification/*
-!verification/VALIDATION.md
-!verification/validation-summary.json
+!verification/
+!verification/dashboard-references.json
 RewardsDashboard-iPhone.zip
 *.xcuserstate
 xcuserdata/
