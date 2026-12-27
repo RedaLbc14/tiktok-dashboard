@@ -19,18 +19,28 @@
     },
     "media_retention": "message_links_and_observations",
     "incremental_update": {
-      "updated_at": "2026-12-27T15:00:00+01:00",
+      "previous_updated_at": "2026-12-27T15:00:00+01:00",
+      "updated_at": "2026-12-27T22:34:11+01:00",
       "source": "Discord Web",
+      "scope": "all_usual_discord_channels",
       "server_id": "1214635502985023548",
       "channel_id": "1343235183481978940",
       "channel_name": "【💸】résultats-élèves",
-      "search": "has:image after:2026-11-21",
-      "matching_messages": 6,
-      "reviewed_attachments": 11,
-      "dashboard_attachments_imported": 8,
-      "non_dashboard_attachments_excluded": 3,
+      "search": "has:image after:2026-12-27; has:image on:2026-12-27",
+      "matching_messages": 0,
+      "reviewed_attachments": 0,
+      "dashboard_attachments_imported": 0,
+      "non_dashboard_attachments_excluded": 0,
+      "channels_scanned": [
+        {"server_id": "1214635502985023548", "channel_id": "1343235183481978940", "channel_name": "【💸】résultats-élèves", "status": "searched_no_new_dashboard"},
+        {"server_id": "613684254366236682", "channel_id": "1204925356419715073", "status": "searched_no_result"},
+        {"server_id": "613684254366236682", "channel_id": "1411088009503313920", "status": "searched_no_result"},
+        {"server_id": "1448457832704770142", "channel_id": "1457498611020726426", "status": "searched_no_result"},
+        {"server_id": "1448457832704770142", "channel_id": "1549044677557096448", "status": "searched_no_result"},
+        {"server_id": "272711665164746752", "channel_id": "1379015982466728017", "status": "not_available_in_current_session"}
+      ],
       "media_retention": "message_links_and_observations",
-      "note": "Les 8 pièces jointes retenues sont des écrans de récompenses TikTok. Les 3 pièces jointes exclues sont des analyses vidéo ou des métriques de profil."
+      "note": "Reprise depuis 2026-12-27T15:00:00+01:00. Aucun nouvel écran de récompenses TikTok trouvé dans les salons accessibles; les canaux historiques indisponibles dans la session Discord courante sont signalés séparément. Aucun média n'a été enregistré."
     },
     "all_history_search": {
       "status": "in_progress",
@@ -79959,8 +79969,8 @@
       "observed": {"view": "Creator rewards", "currency_symbol": "$", "updated_at": "2026-12-24", "estimated_total": 7464, "standard": 171, "additional": 7293, "rpm": 511, "qualified_views": 14600, "chart": {"type": "stacked_bars", "period_kind": "30_days"}, "image_quality": "photograph_with_screen_damage_and_redaction"}
     },
     {
-      "id": "discord-1586322076686622820-1",
-      "source": {"type": "discord_attachment", "server_id": "1214635502985023548", "channel_id": "1343235183481978940", "message_id": "1586322076686622820", "message_url": "https://discord.com/channels/1214635502985023548/1343235183481978940/1586322076686622820", "posted_at": "2026-12-26T10:57+01:00", "timezone": "Europe/Paris", "attachment_ordinal": 1, "media_saved": false},
+      "id": "discord-1586739868677968082-1",
+      "source": {"type": "discord_attachment", "server_id": "1214635502985023548", "channel_id": "1343235183481978940", "message_id": "1586739868677968082", "message_url": "https://discord.com/channels/1214635502985023548/1343235183481978940/1586739868677968082", "posted_at": "2026-12-27T14:37+01:00", "timezone": "Europe/Paris", "attachment_ordinal": 1, "media_saved": false, "source_correction": "Corrected to the Le A dashboard message after Discord permalink review."},
       "tags": ["dashboard", "creator_rewards", "english", "dark", "photograph"],
       "observed": {"view": "Total rewards", "currency_symbol": "$", "updated_at": "2026-12-26", "estimated_total": 62817, "standard": 2408, "additional": 60409, "rpm": 199, "qualified_views": 314200, "additional_rewards_rpm_multiplier": 2509, "chart": {"type": "rewards_calculation"}, "image_quality": "photograph"}
     }
