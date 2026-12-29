@@ -40563,8 +40563,8 @@
             "period_kind": "month",
             "period_start": "2026-06-01",
             "period_end": "2026-06-17",
-            "currency_symbol": "$",
-            "currency": null,
+            "currency_symbol": "€",
+            "currency": "EUR",
             "amounts": {
               "estimated_total": 128953,
               "standard": 7071,
@@ -61896,6 +61896,11 @@
                 "activity_incentive": 119
               }
             },
+            "recent_payouts": [
+              {"period_displayed": "April 2026", "credited_date": "2026-05-15", "amount": 36672, "currency_symbol": "£", "currency": "GBP"},
+              {"period_displayed": "March 2026", "credited_date": "2026-04-15", "amount": 202367, "currency_symbol": "£", "currency": "GBP"},
+              {"period_displayed": "February 2026", "credited_date": "2026-03-15", "amount": 117223, "currency_symbol": "£", "currency": "GBP"}
+            ],
             "visible_ui": [
               "creator_subtotal_card",
               "separate_activity_incentive_card"
@@ -61955,7 +61960,12 @@
                 "standard": 9,
                 "additional": 71
               }
-            }
+            },
+            "recent_payouts": [
+              {"period_displayed": "April 2026", "credited_date": "2026-05-15", "amount": 2079, "currency_symbol": "£", "currency": "GBP"},
+              {"period_displayed": "March 2026", "credited_date": "2026-04-15", "amount": 92341, "currency_symbol": "£", "currency": "GBP"},
+              {"period_displayed": "February 2026", "credited_date": "2026-03-15", "amount": 71, "currency_symbol": "£", "currency": "GBP"}
+            ]
           }
         ]
       }
@@ -87197,6 +87207,965 @@
             },
             "last_updated_displayed": "2026-12-26",
             "qualified_views_displayed": "257.4K"
+          }
+        ]
+      }
+    },
+    {
+      "id": "local-member-dashboard-4508ad461e9a8c3d97c3",
+      "source": {
+        "type": "user_provided",
+        "sha256": "4508ad461e9a8c3d97c30e94464db1f1689d2f5d7ddc34b2871dd1775352d49f",
+        "image_size_px": [
+          1179,
+          2378
+        ]
+      },
+      "tags": [
+        "dashboard",
+        "analytics_overview"
+      ],
+      "observed": {
+        "panels": [
+          {
+            "view": "analytics_overview",
+            "language": "en",
+            "period_displayed": "May 28 – Jun 3",
+            "currency_symbol": "£",
+            "currency": "GBP",
+            "amounts": {
+              "estimated_total": 48279
+            },
+            "metrics": {
+              "post_views": "106K",
+              "profile_views": "184",
+              "likes": "357",
+              "comments": "8",
+              "shares": "34"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "local-member-dashboard-574ff7e0420d31d6f2f7",
+      "source": {
+        "type": "user_provided",
+        "sha256": "574ff7e0420d31d6f2f71968fcfa501108b0acd9cdf7800e64a4eb4ed31c272b",
+        "image_size_px": [
+          688,
+          1381
+        ]
+      },
+      "tags": [
+        "dashboard",
+        "rewards_per_video"
+      ],
+      "observed": {
+        "panels": [
+          {
+            "view": "rewards_per_video",
+            "language": "en",
+            "currency_symbol": "$",
+            "currency": null,
+            "amounts": {
+              "estimated_total": 135464,
+              "standard": 45155,
+              "additional": 90309,
+              "rpm": 200
+            },
+            "qualified_views_displayed": "677.3K",
+            "last_updated_displayed": "2026-05-25",
+            "video_date_displayed": "2026-05-24"
+          }
+        ]
+      }
+    },
+    {
+      "id": "local-member-dashboard-9b7cd5c7788e0853b4b3",
+      "source": {
+        "type": "user_provided",
+        "sha256": "9b7cd5c7788e0853b4b332378029efaf4ae959f7c753c053d30a4aeb8cf62166",
+        "image_size_px": [
+          1080,
+          1246
+        ]
+      },
+      "tags": [
+        "dashboard",
+        "rewards_per_video"
+      ],
+      "observed": {
+        "panels": [
+          {
+            "view": "rewards_per_video",
+            "language": "pt",
+            "currency_symbol": "€",
+            "currency": "EUR",
+            "amounts": {
+              "estimated_total": 19557,
+              "standard": 4819,
+              "additional": 14738,
+              "rpm": 126
+            },
+            "qualified_views_displayed": "154.2K",
+            "last_updated_displayed": "7 de jun. (année partiellement masquée)"
+          }
+        ]
+      }
+    },
+    {
+      "id": "local-member-dashboard-39745072c5f66193cbe2",
+      "source": {
+        "type": "user_provided",
+        "sha256": "39745072c5f66193cbe272b0fcf182318138415bd380a12c214045f7bb4c2953",
+        "image_size_px": [
+          524,
+          823
+        ]
+      },
+      "tags": [
+        "dashboard",
+        "rewards_per_video"
+      ],
+      "observed": {
+        "panels": [
+          {
+            "view": "rewards_per_video",
+            "language": "pt",
+            "currency_symbol": "€",
+            "currency": "EUR",
+            "amounts": {
+              "estimated_total": 17538,
+              "standard": 3802,
+              "additional": 13736,
+              "rpm": 120
+            },
+            "qualified_views_displayed": "145.3K",
+            "last_updated_displayed": "2026-06-15"
+          }
+        ]
+      }
+    },
+    {
+      "id": "local-member-dashboard-d382404c038b627ed62f",
+      "source": {
+        "type": "user_provided",
+        "sha256": "d382404c038b627ed62fc421a8a3ab306a3a9abfda1a9c03b8cd260e33cf199c",
+        "image_size_px": [
+          721,
+          923
+        ]
+      },
+      "tags": [
+        "dashboard",
+        "rewards_per_video"
+      ],
+      "observed": {
+        "panels": [
+          {
+            "view": "rewards_per_video",
+            "language": "en",
+            "currency_symbol": "$",
+            "currency": null,
+            "amounts": {
+              "estimated_total": 281445,
+              "standard": 32670,
+              "additional": 248775,
+              "rpm": 193
+            },
+            "qualified_views_displayed": "1.5M",
+            "last_updated_displayed": "2026-06-07"
+          }
+        ]
+      }
+    },
+    {
+      "id": "local-member-dashboard-452aeb12fe5e062ec29e",
+      "source": {
+        "type": "user_provided",
+        "sha256": "452aeb12fe5e062ec29ed1ae50c8ad21affe693a61a288efa844cdb690204c69",
+        "image_size_px": [
+          1080,
+          2116
+        ]
+      },
+      "tags": [
+        "dashboard",
+        "rewards_dashboard"
+      ],
+      "observed": {
+        "panels": [
+          {
+            "view": "rewards_dashboard",
+            "language": "de",
+            "period_kind": "month",
+            "period_start": "2026-05-01",
+            "period_end": "2026-05-31",
+            "currency_symbol": "$",
+            "currency": null,
+            "amounts": {
+              "estimated_total": 306700,
+              "standard": 50829,
+              "additional": 255871
+            },
+            "last_updated_displayed": "10. Juni",
+            "tooltip": {
+              "date": "2026-05-31",
+              "amounts": {
+                "total": 18550,
+                "standard": 2284,
+                "additional": 16266
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "local-member-dashboard-77ff51579f8a352c509d",
+      "source": {
+        "type": "user_provided",
+        "sha256": "77ff51579f8a352c509d2d568e9e55cb63289b0cd4b6372986afb4fdfab5a852",
+        "image_size_px": [
+          591,
+          913
+        ]
+      },
+      "tags": [
+        "dashboard",
+        "rewards_per_video"
+      ],
+      "observed": {
+        "panels": [
+          {
+            "view": "rewards_per_video",
+            "language": "de",
+            "currency_symbol": "€",
+            "currency": "EUR",
+            "amounts": {
+              "estimated_total": 4526,
+              "standard": 452,
+              "additional": 4074,
+              "rpm": 306
+            },
+            "qualified_views_displayed": "14.8K",
+            "last_updated_displayed": "2026-06-18"
+          }
+        ]
+      }
+    },
+    {
+      "id": "local-member-dashboard-d39b8051613742cb1fbb",
+      "source": {
+        "type": "user_provided",
+        "sha256": "d39b8051613742cb1fbb7c68d2449e12dd4a95f17926bbaecdb91724e349138f",
+        "image_size_px": [
+          1080,
+          2116
+        ]
+      },
+      "tags": [
+        "dashboard",
+        "rewards_dashboard"
+      ],
+      "observed": {
+        "panels": [
+          {
+            "view": "rewards_dashboard",
+            "language": "de",
+            "period_kind": "month",
+            "period_start": "2026-05-01",
+            "period_end": "2026-05-31",
+            "currency_symbol": "€",
+            "currency": "EUR",
+            "amounts": {
+              "estimated_total": 263283,
+              "standard": 43546,
+              "additional": 218725,
+              "restated_rewards": 1012
+            },
+            "last_updated_displayed": "31. Mai"
+          }
+        ]
+      }
+    },
+    {
+      "id": "local-member-dashboard-147101b28525864f4fe7",
+      "source": {
+        "type": "user_provided",
+        "sha256": "147101b28525864f4fe7b0db5113f18a5eb07876b7125e04c5fa76d507710ef7",
+        "image_size_px": [
+          1179,
+          2556
+        ]
+      },
+      "tags": [
+        "dashboard",
+        "analytics_overview"
+      ],
+      "observed": {
+        "panels": [
+          {
+            "view": "analytics_overview",
+            "language": "en",
+            "period_displayed": "May 28 – Jun 24",
+            "currency_symbol": "$",
+            "currency": null,
+            "amounts": {
+              "estimated_total": 136259
+            },
+            "metrics": {
+              "post_views": "6.3M",
+              "profile_views": "26K",
+              "likes": "482K",
+              "comments": "7,740",
+              "shares": "23K"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "local-member-dashboard-fbfda15123152c45aac0",
+      "source": {
+        "type": "user_provided",
+        "sha256": "fbfda15123152c45aac096952a795ed8b73a85b5e714c4aa244696b5751ae32f",
+        "image_size_px": [
+          1290,
+          1038
+        ]
+      },
+      "tags": [
+        "dashboard",
+        "rewards_per_video"
+      ],
+      "observed": {
+        "panels": [
+          {
+            "view": "rewards_per_video",
+            "language": "en",
+            "currency_symbol": "£",
+            "currency": "GBP",
+            "amounts": {
+              "estimated_total": 49608,
+              "standard": 4914,
+              "additional": 44694,
+              "rpm": 106
+            },
+            "qualified_views_displayed": "467.4K",
+            "last_updated_displayed": "2026-06-09"
+          }
+        ]
+      }
+    },
+    {
+      "id": "local-member-dashboard-351f599a5dfbb69e11f1",
+      "source": {
+        "type": "user_provided",
+        "sha256": "351f599a5dfbb69e11f1ed0fc8690e6749413aef62e1b24908b1ceba8bba4a93",
+        "image_size_px": [
+          966,
+          1565
+        ]
+      },
+      "tags": [
+        "dashboard",
+        "rewards_per_video"
+      ],
+      "observed": {
+        "panels": [
+          {
+            "view": "rewards_per_video",
+            "language": "en",
+            "currency_symbol": "$",
+            "currency": null,
+            "amounts": {
+              "estimated_total": 83563,
+              "standard": 568,
+              "additional": 82995,
+              "rpm": 11538
+            },
+            "qualified_views_displayed": "7.2K",
+            "last_updated_displayed": "2026-06-08"
+          }
+        ]
+      }
+    },
+    {
+      "id": "local-member-dashboard-e99a5c98a71f2334d312",
+      "source": {
+        "type": "user_provided",
+        "sha256": "e99a5c98a71f2334d3126f7bcea68311877c6855326f2a142a655c690bfd30e8",
+        "image_size_px": [
+          1179,
+          2556
+        ]
+      },
+      "tags": [
+        "dashboard",
+        "video_analysis"
+      ],
+      "observed": {
+        "panels": [
+          {
+            "view": "video_analysis",
+            "language": "fr",
+            "currency_symbol": "$",
+            "currency": null,
+            "amounts": {
+              "estimated_total": 14837
+            },
+            "last_updated_displayed": "2026-06-08",
+            "metrics": {
+              "video_views": "285968",
+              "total_play_time": "2984 h:37 m:29 s",
+              "average_watch_time": "37.4 s",
+              "watched_full_video": "40.62%",
+              "new_followers": "91"
+            },
+            "chart_dates_displayed": [
+              "9 mai",
+              "15 mai"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "local-member-dashboard-7eee6fc25f84a27fa143",
+      "source": {
+        "type": "user_provided",
+        "sha256": "7eee6fc25f84a27fa14395297bb4339a1328630e482bfa7988e1ce13f33111bb",
+        "image_size_px": [
+          1179,
+          2556
+        ]
+      },
+      "tags": [
+        "dashboard",
+        "video_analysis"
+      ],
+      "observed": {
+        "panels": [
+          {
+            "view": "video_analysis",
+            "language": "fr",
+            "currency_symbol": "$",
+            "currency": null,
+            "amounts": {
+              "estimated_total": 19191
+            },
+            "last_updated_displayed": "2026-06-08",
+            "metrics": {
+              "video_views": "227652",
+              "total_play_time": "1848 h:10 m:31 s",
+              "average_watch_time": "28.8 s",
+              "watched_full_video": "17.96%",
+              "new_followers": "217"
+            },
+            "chart_dates_displayed": [
+              "28 mai",
+              "3 juin"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "local-member-dashboard-a31bf67c3af49d2a45c6",
+      "source": {
+        "type": "user_provided",
+        "sha256": "a31bf67c3af49d2a45c60f0c37675a527bfd7c16bb9d5c0eae510c806e476620",
+        "image_size_px": [
+          1179,
+          2556
+        ]
+      },
+      "tags": [
+        "dashboard",
+        "video_analysis"
+      ],
+      "observed": {
+        "panels": [
+          {
+            "view": "video_analysis",
+            "language": "fr",
+            "currency_symbol": "$",
+            "currency": null,
+            "amounts": {
+              "estimated_total": 12756
+            },
+            "metrics": {
+              "video_views": "131829",
+              "total_play_time": "1176 h:9 m:55 s",
+              "average_watch_time": "32.3 s",
+              "watched_full_video": "23.49%",
+              "new_followers": "38"
+            },
+            "chart_dates_displayed": [
+              "1 juin",
+              "7 juin"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "local-member-dashboard-96bed9283218dc6a1f3a",
+      "source": {
+        "type": "user_provided",
+        "sha256": "96bed9283218dc6a1f3a55c38620926327bdff7d4b6248cffebcf0ae0d2ba29a",
+        "image_size_px": [
+          1440,
+          2492
+        ]
+      },
+      "tags": [
+        "dashboard",
+        "rewards_per_video"
+      ],
+      "observed": {
+        "panels": [
+          {
+            "view": "rewards_per_video",
+            "language": "en",
+            "currency_symbol": "$",
+            "currency": null,
+            "amounts": {
+              "estimated_total": 167904,
+              "standard": 10529,
+              "additional": 157375,
+              "rpm": 524
+            },
+            "qualified_views_displayed": "320.3K",
+            "last_updated_displayed": "2026-06-14"
+          }
+        ]
+      }
+    },
+    {
+      "id": "local-member-dashboard-0196f2d43d0dfbf2d204",
+      "source": {
+        "type": "user_provided",
+        "sha256": "0196f2d43d0dfbf2d2046735a5d7a5f25f215bf8f1f85a3899fd452688920f46",
+        "image_size_px": [
+          1179,
+          2556
+        ]
+      },
+      "tags": [
+        "dashboard",
+        "video_analysis"
+      ],
+      "observed": {
+        "panels": [
+          {
+            "view": "video_analysis",
+            "language": "en",
+            "currency_symbol": "$",
+            "currency": null,
+            "amounts": {
+              "estimated_total": 59773
+            },
+            "metrics": {
+              "video_views": "1.7M",
+              "total_play_time": "14477h:25m",
+              "average_watch_time": "29.4s",
+              "watched_full_video": "33.26%",
+              "new_followers": "1.8K"
+            },
+            "chart_dates_displayed": [
+              "Jun 16",
+              "Jun 18"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "local-member-dashboard-67dda23ec8e054ec0a71",
+      "source": {
+        "type": "user_provided",
+        "sha256": "67dda23ec8e054ec0a716a3fef865267165ddf3eea5233b0a78ddd1ecefee4e0",
+        "image_size_px": [
+          1179,
+          1928
+        ]
+      },
+      "tags": [
+        "dashboard",
+        "rewards_per_video"
+      ],
+      "observed": {
+        "panels": [
+          {
+            "view": "rewards_per_video",
+            "language": "en",
+            "currency_symbol": "$",
+            "currency": null,
+            "amounts": {
+              "estimated_total": 59773,
+              "standard": 13579,
+              "additional": 46194,
+              "rpm": 81
+            },
+            "qualified_views_displayed": "732K",
+            "last_updated_displayed": "2026-06-17"
+          }
+        ]
+      }
+    },
+    {
+      "id": "local-member-dashboard-b8d69a5929faaa867942",
+      "source": {
+        "type": "user_provided",
+        "sha256": "b8d69a5929faaa867942f30ba491a555e2d9595efd80693be83c5c0add0865dc",
+        "image_size_px": [
+          1179,
+          2556
+        ]
+      },
+      "tags": [
+        "dashboard",
+        "video_analysis"
+      ],
+      "observed": {
+        "panels": [
+          {
+            "view": "video_analysis",
+            "language": "en",
+            "currency_symbol": "$",
+            "currency": null,
+            "amounts": {
+              "estimated_total": 86242
+            },
+            "metrics": {
+              "video_views": "1.8M",
+              "total_play_time": "15578h:50m",
+              "average_watch_time": "29.2s",
+              "watched_full_video": "32.89%",
+              "new_followers": "2.1K"
+            },
+            "chart_dates_displayed": [
+              "Jun 16",
+              "Jun 20"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "local-member-dashboard-e64a4ac101d1feefbc73",
+      "source": {
+        "type": "user_provided",
+        "sha256": "e64a4ac101d1feefbc73c354471b4ab98302ffe5576ffe493a3543b7e26ff288",
+        "image_size_px": [
+          1320,
+          2868
+        ]
+      },
+      "tags": [
+        "dashboard",
+        "analytics_overview"
+      ],
+      "observed": {
+        "panels": [
+          {
+            "view": "analytics_overview",
+            "language": "en",
+            "period_displayed": "May 8 – Jun 4",
+            "currency_symbol": "$",
+            "currency": null,
+            "amounts": {
+              "estimated_total": 203379
+            },
+            "metrics": {
+              "post_views": "4.1M",
+              "profile_views": "7,370",
+              "likes": "33K",
+              "comments": "272",
+              "shares": "622"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "local-member-dashboard-203724c93f87c184d22d",
+      "source": {
+        "type": "user_provided",
+        "sha256": "203724c93f87c184d22d5bd4efd33b06bf8451e91f7498bfd8ea67229d51a14f",
+        "image_size_px": [
+          1179,
+          1121
+        ]
+      },
+      "tags": [
+        "dashboard",
+        "analytics_overview"
+      ],
+      "observed": {
+        "panels": [
+          {
+            "view": "analytics_overview",
+            "language": "en",
+            "period_displayed": "Jun 8 – Jun 14",
+            "currency_symbol": "€",
+            "currency": "EUR",
+            "amounts": {
+              "estimated_total": 102720
+            },
+            "metrics": {
+              "post_views": "1.5M",
+              "profile_views": "11K",
+              "likes": "114K",
+              "comments": "1,007",
+              "shares": "9,024"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "local-member-dashboard-6df71ec31396d6dbaada",
+      "source": {
+        "type": "user_provided",
+        "sha256": "6df71ec31396d6dbaadaa00bc34f43b2aca089d68ea8e7d9b34a3cb293d733db",
+        "image_size_px": [
+          1170,
+          1867
+        ]
+      },
+      "tags": [
+        "dashboard",
+        "rewards_per_video"
+      ],
+      "observed": {
+        "panels": [
+          {
+            "view": "rewards_per_video",
+            "language": "fr",
+            "currency_symbol": "€",
+            "currency": "EUR",
+            "amounts": {
+              "estimated_total": 69642,
+              "standard": 6218,
+              "additional": 63424,
+              "rpm": 127
+            },
+            "qualified_views_displayed": "547.4K",
+            "last_updated_displayed": "2026-05-25"
+          }
+        ]
+      }
+    },
+    {
+      "id": "local-member-dashboard-1381ad6fca8f3f4ecc75",
+      "source": {
+        "type": "user_provided",
+        "sha256": "1381ad6fca8f3f4ecc758b2af5ede79c48b0abfb915a247766f4ff38c91819df",
+        "image_size_px": [
+          1170,
+          1785
+        ]
+      },
+      "tags": [
+        "dashboard",
+        "video_analysis"
+      ],
+      "observed": {
+        "panels": [
+          {
+            "view": "video_analysis",
+            "language": "fr",
+            "currency_symbol": "$",
+            "currency": null,
+            "amounts": {
+              "estimated_total": 90182
+            },
+            "last_updated_displayed": "2026-06-04",
+            "metrics": {
+              "video_views": "1422632",
+              "total_play_time": "11879 h:15 m:7 s",
+              "average_watch_time": "29.2 s",
+              "watched_full_video": "20.07%",
+              "new_followers": "2855"
+            },
+            "chart_dates_displayed": [
+              "14 mai",
+              "20 mai"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "local-member-dashboard-845b927caf25af917d0d",
+      "source": {
+        "type": "user_provided",
+        "sha256": "845b927caf25af917d0d49a5847d02cf6e926401a24c29c9b2cca381ed80e965",
+        "image_size_px": [
+          1080,
+          1920
+        ]
+      },
+      "tags": [
+        "dashboard",
+        "rewards_dashboard"
+      ],
+      "observed": {
+        "panels": [
+          {
+            "view": "rewards_dashboard",
+            "language": "en",
+            "period_kind": "month",
+            "period_start": "2026-04-01",
+            "period_end": "2026-04-15",
+            "currency_symbol": "$",
+            "currency": null,
+            "amounts": {
+              "estimated_total": 299244,
+              "standard": 68744,
+              "additional": 230500,
+              "displayed_increase": 22125
+            },
+            "last_updated_displayed": "Apr 15"
+          }
+        ]
+      }
+    },
+    {
+      "id": "local-member-dashboard-726224e429d1801e8b4c",
+      "source": {
+        "type": "local_video",
+        "sha256": "726224e429d1801e8b4cf10b661d6a4fb9a970aa0fa912e35a2e0e9f67f08ce2",
+        "frame_times_seconds": [
+          0.201,
+          1.019,
+          1.855,
+          2.691,
+          3.51
+        ],
+        "duration_seconds": 4.142
+      },
+      "tags": [
+        "dashboard",
+        "video_analysis"
+      ],
+      "observed": {
+        "panels": [
+          {
+            "view": "video_analysis",
+            "language": "en",
+            "tab": "viewers",
+            "metrics": {
+              "total_viewers": "1.8M",
+              "non_followers": "100%",
+              "audience_age": {
+                "18–24": "41%",
+                "25–34": "40%",
+                "35–44": "12%",
+                "45–54": "4%",
+                "55+": "3%"
+              },
+              "top_location": {
+                "location": "United States",
+                "share": "93.2%"
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "local-member-dashboard-c4e2fff751065b61085b",
+      "source": {
+        "type": "user_provided",
+        "sha256": "c4e2fff751065b61085b17d97762fb847c79f5403ce4cf3b9eb883452c55db75",
+        "image_size_px": [
+          2048,
+          1152
+        ]
+      },
+      "tags": [
+        "dashboard",
+        "daily_rewards_tooltip"
+      ],
+      "observed": {
+        "panels": [
+          {
+            "view": "daily_rewards_tooltip",
+            "language": "hr",
+            "currency_symbol": "$",
+            "currency": null,
+            "tooltip": {
+              "date_displayed": "29. svi",
+              "amounts": {
+                "total": 18057,
+                "standard": 4295,
+                "additional": 13762
+              }
+            }
+          },
+          {
+            "view": "daily_rewards_tooltip",
+            "language": "en",
+            "currency_symbol": "$",
+            "currency": null,
+            "tooltip": {
+              "date_displayed": "May 29",
+              "amounts": {
+                "total": 38055,
+                "standard": 4018,
+                "additional": 34037
+              }
+            }
+          },
+          {
+            "view": "daily_rewards_tooltip",
+            "language": "en",
+            "currency_symbol": "$",
+            "currency": null,
+            "tooltip": {
+              "date_displayed": "May 29",
+              "amounts": {
+                "total": 25167
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "local-member-dashboard-25a2cb0edcfdc5befe3e",
+      "source": {
+        "type": "user_provided",
+        "sha256": "25a2cb0edcfdc5befe3e0f891a4db606261ad2b17bcffe3da0231226ae1e0072",
+        "image_size_px": [
+          2160,
+          2880
+        ]
+      },
+      "tags": [
+        "dashboard",
+        "rewards_per_video"
+      ],
+      "observed": {
+        "panels": [
+          {
+            "view": "rewards_per_video",
+            "language": "en",
+            "currency_symbol": "$",
+            "currency": null,
+            "amounts": {
+              "estimated_total": 3800,
+              "standard": 245,
+              "additional": 3555,
+              "rpm": 519
+            },
+            "qualified_views_displayed": "7.3K",
+            "last_updated_displayed": "2026-06-06"
           }
         ]
       }
