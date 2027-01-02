@@ -44,20 +44,22 @@
       "scope": "six_usual_discord_channels",
       "status": "complete_for_direct_image_attachments",
       "search_window": {
-        "start_date_inclusive": "2026-12-27",
-        "end_date_inclusive": "2026-12-29",
+        "start_date_inclusive": "2027-01-02",
+        "end_date_inclusive": "2027-01-02",
         "timezone": "Europe/Paris"
       },
-      "resume_after": "2026-12-27T22:52:59+01:00",
-      "checked_at": "2026-12-29T17:23:14+01:00",
-      "next_search_start_date_inclusive": "2026-12-29",
+      "resume_after": "2027-01-02T01:57:17+01:00",
+      "checked_at": "2027-01-02T02:26:47.179+01:00",
+      "next_search_start_date_inclusive": "2027-01-02",
       "channels": [
         {
           "server_id": "1214635502985023548",
           "channel_id": "1343235183481978940",
           "status": "complete_for_direct_image_attachments",
-          "reviewed_attachments": 1,
-          "excluded_out_of_scope_attachments": 1,
+          "method": "discord_channel_history",
+          "last_message_seen_at": "2027-01-01T14:08:27.639+00:00",
+          "reviewed_messages": 0,
+          "reviewed_attachments": 0,
           "duplicates_excluded": 0,
           "imported_reference_count": 0
         },
@@ -65,26 +67,32 @@
           "server_id": "613684254366236682",
           "channel_id": "1204925356419715073",
           "status": "complete_for_direct_image_attachments",
-          "reviewed_attachments": 8,
-          "excluded_out_of_scope_attachments": 6,
+          "method": "discord_channel_history",
+          "last_message_seen_at": "2027-01-02T01:08:17.527+00:00",
+          "reviewed_messages": 1,
+          "reviewed_attachments": 0,
           "duplicates_excluded": 0,
-          "imported_reference_count": 2
+          "imported_reference_count": 0
         },
         {
           "server_id": "613684254366236682",
           "channel_id": "1411088009503313920",
           "status": "complete_for_direct_image_attachments",
-          "reviewed_attachments": 18,
-          "excluded_out_of_scope_attachments": 9,
+          "method": "discord_channel_history",
+          "last_message_seen_at": "2027-01-02T01:22:10.712+00:00",
+          "reviewed_messages": 4,
+          "reviewed_attachments": 0,
           "duplicates_excluded": 0,
-          "imported_reference_count": 9
+          "imported_reference_count": 0
         },
         {
           "server_id": "1448457832704770142",
           "channel_id": "1457498611020726426",
           "status": "complete_for_direct_image_attachments",
+          "method": "discord_channel_history",
+          "last_message_seen_at": "2026-12-22T21:47:16.920+00:00",
+          "reviewed_messages": 0,
           "reviewed_attachments": 0,
-          "excluded_out_of_scope_attachments": 0,
           "duplicates_excluded": 0,
           "imported_reference_count": 0
         },
@@ -92,8 +100,10 @@
           "server_id": "1448457832704770142",
           "channel_id": "1549044677557096448",
           "status": "complete_for_direct_image_attachments",
+          "method": "discord_channel_history",
+          "last_message_seen_at": "2026-12-26T17:01:40.264+00:00",
+          "reviewed_messages": 0,
           "reviewed_attachments": 0,
-          "excluded_out_of_scope_attachments": 0,
           "duplicates_excluded": 0,
           "imported_reference_count": 0
         },
@@ -101,13 +111,15 @@
           "server_id": "272711665164746752",
           "channel_id": "1379015982466728017",
           "status": "complete_for_direct_image_attachments",
-          "reviewed_attachments": 1,
-          "excluded_out_of_scope_attachments": 0,
+          "method": "discord_channel_history",
+          "last_message_seen_at": "2026-12-31T16:33:48.456+00:00",
+          "reviewed_messages": 0,
+          "reviewed_attachments": 0,
           "duplicates_excluded": 0,
-          "imported_reference_count": 1
+          "imported_reference_count": 0
         }
       ],
-      "new_dashboard_reference_count": 12,
+      "new_dashboard_reference_count": 0,
       "media_retention": "message_links_and_observations"
     },
     "incremental_search_history": [
@@ -494,6 +506,88 @@
           }
         ],
         "new_dashboard_reference_count": 12,
+        "media_retention": "message_links_and_observations"
+      },
+      {
+        "scope": "six_usual_discord_channels",
+        "status": "complete_for_direct_image_attachments",
+        "search_window": {
+          "start_date_inclusive": "2027-01-02",
+          "end_date_inclusive": "2027-01-02",
+          "timezone": "Europe/Paris"
+        },
+        "resume_after": "2027-01-02T01:57:17+01:00",
+        "checked_at": "2027-01-02T02:26:47.179+01:00",
+        "next_search_start_date_inclusive": "2027-01-02",
+        "channels": [
+          {
+            "server_id": "1214635502985023548",
+            "channel_id": "1343235183481978940",
+            "status": "complete_for_direct_image_attachments",
+            "method": "discord_channel_history",
+            "last_message_seen_at": "2027-01-01T14:08:27.639+00:00",
+            "reviewed_messages": 0,
+            "reviewed_attachments": 0,
+            "duplicates_excluded": 0,
+            "imported_reference_count": 0
+          },
+          {
+            "server_id": "613684254366236682",
+            "channel_id": "1204925356419715073",
+            "status": "complete_for_direct_image_attachments",
+            "method": "discord_channel_history",
+            "last_message_seen_at": "2027-01-02T01:08:17.527+00:00",
+            "reviewed_messages": 1,
+            "reviewed_attachments": 0,
+            "duplicates_excluded": 0,
+            "imported_reference_count": 0
+          },
+          {
+            "server_id": "613684254366236682",
+            "channel_id": "1411088009503313920",
+            "status": "complete_for_direct_image_attachments",
+            "method": "discord_channel_history",
+            "last_message_seen_at": "2027-01-02T01:22:10.712+00:00",
+            "reviewed_messages": 4,
+            "reviewed_attachments": 0,
+            "duplicates_excluded": 0,
+            "imported_reference_count": 0
+          },
+          {
+            "server_id": "1448457832704770142",
+            "channel_id": "1457498611020726426",
+            "status": "complete_for_direct_image_attachments",
+            "method": "discord_channel_history",
+            "last_message_seen_at": "2026-12-22T21:47:16.920+00:00",
+            "reviewed_messages": 0,
+            "reviewed_attachments": 0,
+            "duplicates_excluded": 0,
+            "imported_reference_count": 0
+          },
+          {
+            "server_id": "1448457832704770142",
+            "channel_id": "1549044677557096448",
+            "status": "complete_for_direct_image_attachments",
+            "method": "discord_channel_history",
+            "last_message_seen_at": "2026-12-26T17:01:40.264+00:00",
+            "reviewed_messages": 0,
+            "reviewed_attachments": 0,
+            "duplicates_excluded": 0,
+            "imported_reference_count": 0
+          },
+          {
+            "server_id": "272711665164746752",
+            "channel_id": "1379015982466728017",
+            "status": "complete_for_direct_image_attachments",
+            "method": "discord_channel_history",
+            "last_message_seen_at": "2026-12-31T16:33:48.456+00:00",
+            "reviewed_messages": 0,
+            "reviewed_attachments": 0,
+            "duplicates_excluded": 0,
+            "imported_reference_count": 0
+          }
+        ],
+        "new_dashboard_reference_count": 0,
         "media_retention": "message_links_and_observations"
       }
     ],
