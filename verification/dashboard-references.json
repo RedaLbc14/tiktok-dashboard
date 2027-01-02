@@ -4,7 +4,29 @@
   "amount_unit": "currency_minor_units",
   "coordinate_origin": "image_top_left",
   "discord": {
-    "imported_reference_count": 1040,
+    "imported_reference_count": 1052,
+    "partial_import_history": [
+      {
+        "status": "partial_verified_attachments",
+        "resume_after": "2026-12-29T17:23:14+01:00",
+        "recorded_at": "2027-01-02T01:57:17+01:00",
+        "reference_ids": [
+          "discord-1587704348635308173-1",
+          "discord-1587825015494148256-1",
+          "discord-1587901835166089297-1",
+          "discord-1588335801757077575-1",
+          "discord-1588349895532871821-1",
+          "discord-1588381448300400762-1",
+          "discord-1588387609464283138-1",
+          "discord-1588387609464283138-2",
+          "discord-1588387609464283138-3",
+          "discord-1588387609464283138-4",
+          "discord-1588387609464283138-5",
+          "discord-1588661562162413578-1"
+        ],
+        "manual_review_complete": false
+      }
+    ],
     "total_matching_messages_with_images": 5090,
     "search_window": {
       "start_date": "2026-01-01",
@@ -88702,6 +88724,457 @@
             "metrics": {
               "post_views": "250.140",
               "net_followers": "305"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "discord-1587704348635308173-1",
+      "source": {
+        "type": "discord_attachment",
+        "message_url": "https://discord.com/channels/613684254366236682/1411088009503313920/1587704348635308173",
+        "server_id": "613684254366236682",
+        "channel_id": "1411088009503313920",
+        "message_id": "1587704348635308173",
+        "posted_at": "2026-12-30T06:30:14.835+01:00",
+        "timezone": "Europe/Paris",
+        "attachment_ordinal": 1,
+        "attachment_count": 2,
+        "media_saved": false
+      },
+      "tags": [
+        "dashboard",
+        "video_analysis"
+      ],
+      "observed": {
+        "panels": [
+          {
+            "view": "video_analysis",
+            "language": "en",
+            "metrics": {
+              "video_views": "554.8K",
+              "total_play_time": "3759h:15m",
+              "average_watch_time": "19.2s",
+              "watched_full_video": "10.72%",
+              "new_followers": "8.1K"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "discord-1587825015494148256-1",
+      "source": {
+        "type": "discord_attachment",
+        "message_url": "https://discord.com/channels/272711665164746752/1379015982466728017/1587825015494148256",
+        "server_id": "272711665164746752",
+        "channel_id": "1379015982466728017",
+        "message_id": "1587825015494148256",
+        "posted_at": "2026-12-30T14:29:44.056+01:00",
+        "timezone": "Europe/Paris",
+        "attachment_ordinal": 1,
+        "attachment_count": 1,
+        "media_saved": false
+      },
+      "tags": [
+        "dashboard",
+        "rewards_dashboard"
+      ],
+      "observed": {
+        "panels": [
+          {
+            "view": "rewards_dashboard",
+            "language": "fr",
+            "currency_symbol": "€",
+            "currency": "EUR",
+            "amounts": {
+              "estimated_total": 172702,
+              "standard": 20603,
+              "additional": 152099
+            },
+            "period_kind": "range",
+            "period_start": "2026-11-01",
+            "period_end": "2026-12-29",
+            "chart_type": "line"
+          }
+        ]
+      }
+    },
+    {
+      "id": "discord-1587901835166089297-1",
+      "source": {
+        "type": "discord_attachment",
+        "message_url": "https://discord.com/channels/272711665164746752/1379015982466728017/1587901835166089297",
+        "server_id": "272711665164746752",
+        "channel_id": "1379015982466728017",
+        "message_id": "1587901835166089297",
+        "posted_at": "2026-12-30T19:34:59.293+01:00",
+        "timezone": "Europe/Paris",
+        "attachment_ordinal": 1,
+        "attachment_count": 1,
+        "media_saved": false
+      },
+      "tags": [
+        "dashboard",
+        "rewards_dashboard"
+      ],
+      "observed": {
+        "panels": [
+          {
+            "view": "rewards_dashboard",
+            "language": "fr",
+            "currency_symbol": "$",
+            "currency": null,
+            "amounts": {
+              "estimated_total": 176880,
+              "standard": 7903,
+              "additional": 168977
+            },
+            "period_kind": "range",
+            "period_start": "2026-12-18",
+            "period_end": "2026-12-29",
+            "tooltip": {
+              "date": "2026-12-29",
+              "amounts": {
+                "total": 14214,
+                "standard": 648,
+                "additional": 13566
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "discord-1588335801757077575-1",
+      "source": {
+        "type": "discord_attachment",
+        "message_url": "https://discord.com/channels/613684254366236682/1411088009503313920/1588335801757077575",
+        "server_id": "613684254366236682",
+        "channel_id": "1411088009503313920",
+        "message_id": "1588335801757077575",
+        "posted_at": "2027-01-01T00:19:24.991+01:00",
+        "timezone": "Europe/Paris",
+        "attachment_ordinal": 1,
+        "attachment_count": 1,
+        "media_saved": false
+      },
+      "tags": [
+        "dashboard",
+        "video_analysis"
+      ],
+      "observed": {
+        "panels": [
+          {
+            "view": "video_analysis",
+            "language": "en",
+            "metrics": {
+              "video_views": "3.7K",
+              "average_watch_time": "41.8s",
+              "watched_full_video": "41.1%",
+              "new_followers": "11"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "discord-1588349895532871821-1",
+      "source": {
+        "type": "discord_attachment",
+        "message_url": "https://discord.com/channels/613684254366236682/1204925356419715073/1588349895532871821",
+        "server_id": "613684254366236682",
+        "channel_id": "1204925356419715073",
+        "message_id": "1588349895532871821",
+        "posted_at": "2027-01-01T01:15:25.209+01:00",
+        "timezone": "Europe/Paris",
+        "attachment_ordinal": 1,
+        "attachment_count": 1,
+        "media_saved": false
+      },
+      "tags": [
+        "dashboard",
+        "daily_rewards_tooltip"
+      ],
+      "observed": {
+        "panels": [
+          {
+            "view": "daily_rewards_tooltip",
+            "language": "en",
+            "currency_symbol": "£",
+            "currency": "GBP",
+            "date": "2026-12-30",
+            "amounts": {
+              "total": 12535,
+              "standard": 976,
+              "additional": 11559
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "discord-1588381448300400762-1",
+      "source": {
+        "type": "discord_attachment",
+        "message_url": "https://discord.com/channels/613684254366236682/1204925356419715073/1588381448300400762",
+        "server_id": "613684254366236682",
+        "channel_id": "1204925356419715073",
+        "message_id": "1588381448300400762",
+        "posted_at": "2027-01-01T03:20:47.975+01:00",
+        "timezone": "Europe/Paris",
+        "attachment_ordinal": 1,
+        "attachment_count": 1,
+        "media_saved": false
+      },
+      "tags": [
+        "dashboard",
+        "rewards_dashboard"
+      ],
+      "observed": {
+        "panels": [
+          {
+            "view": "rewards_dashboard",
+            "language": "en",
+            "currency_symbol": "$",
+            "currency": null,
+            "amounts": {
+              "estimated_total": 123822
+            },
+            "period_kind": "month",
+            "period_start": "2026-12-01",
+            "period_end": "2026-12-30"
+          }
+        ]
+      }
+    },
+    {
+      "id": "discord-1588387609464283138-1",
+      "source": {
+        "type": "discord_attachment",
+        "message_url": "https://discord.com/channels/1214635502985023548/1343235183481978940/1588387609464283138",
+        "server_id": "1214635502985023548",
+        "channel_id": "1343235183481978940",
+        "message_id": "1588387609464283138",
+        "posted_at": "2027-01-01T03:45:16.911+01:00",
+        "timezone": "Europe/Paris",
+        "attachment_ordinal": 1,
+        "attachment_count": 5,
+        "media_saved": false
+      },
+      "tags": [
+        "dashboard",
+        "rewards_dashboard"
+      ],
+      "observed": {
+        "panels": [
+          {
+            "view": "rewards_dashboard",
+            "language": "fr",
+            "currency_symbol": "€",
+            "currency": "EUR",
+            "amounts": {
+              "estimated_total": 592,
+              "standard": 46,
+              "additional": 546
+            },
+            "period_kind": "month",
+            "period_start": "2026-12-01",
+            "period_end": "2026-12-30",
+            "total_all_rewards_displayed": 807,
+            "activity_incentive_displayed": 215
+          }
+        ]
+      }
+    },
+    {
+      "id": "discord-1588387609464283138-2",
+      "source": {
+        "type": "discord_attachment",
+        "message_url": "https://discord.com/channels/1214635502985023548/1343235183481978940/1588387609464283138",
+        "server_id": "1214635502985023548",
+        "channel_id": "1343235183481978940",
+        "message_id": "1588387609464283138",
+        "posted_at": "2027-01-01T03:45:16.911+01:00",
+        "timezone": "Europe/Paris",
+        "attachment_ordinal": 2,
+        "attachment_count": 5,
+        "media_saved": false
+      },
+      "tags": [
+        "dashboard",
+        "rewards_dashboard"
+      ],
+      "observed": {
+        "panels": [
+          {
+            "view": "rewards_dashboard",
+            "language": "fr",
+            "currency_symbol": "€",
+            "currency": "EUR",
+            "amounts": {
+              "estimated_total": 4607,
+              "standard": 741,
+              "additional": 3866
+            },
+            "period_kind": "month",
+            "period_start": "2026-12-01",
+            "period_end": "2026-12-30",
+            "tooltip": {
+              "date": "2026-12-30",
+              "amounts": {
+                "total": 13,
+                "standard": 1,
+                "additional": 12
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "discord-1588387609464283138-3",
+      "source": {
+        "type": "discord_attachment",
+        "message_url": "https://discord.com/channels/1214635502985023548/1343235183481978940/1588387609464283138",
+        "server_id": "1214635502985023548",
+        "channel_id": "1343235183481978940",
+        "message_id": "1588387609464283138",
+        "posted_at": "2027-01-01T03:45:16.911+01:00",
+        "timezone": "Europe/Paris",
+        "attachment_ordinal": 3,
+        "attachment_count": 5,
+        "media_saved": false
+      },
+      "tags": [
+        "dashboard",
+        "rewards_dashboard"
+      ],
+      "observed": {
+        "panels": [
+          {
+            "view": "rewards_dashboard",
+            "language": "de",
+            "currency_symbol": "$",
+            "currency": null,
+            "amounts": {
+              "estimated_total": 7596
+            },
+            "period_kind": "month",
+            "period_start": "2026-12-01",
+            "period_end": "2026-12-30"
+          }
+        ]
+      }
+    },
+    {
+      "id": "discord-1588387609464283138-4",
+      "source": {
+        "type": "discord_attachment",
+        "message_url": "https://discord.com/channels/1214635502985023548/1343235183481978940/1588387609464283138",
+        "server_id": "1214635502985023548",
+        "channel_id": "1343235183481978940",
+        "message_id": "1588387609464283138",
+        "posted_at": "2027-01-01T03:45:16.911+01:00",
+        "timezone": "Europe/Paris",
+        "attachment_ordinal": 4,
+        "attachment_count": 5,
+        "media_saved": false
+      },
+      "tags": [
+        "dashboard",
+        "rewards_dashboard"
+      ],
+      "observed": {
+        "panels": [
+          {
+            "view": "rewards_dashboard",
+            "language": "de",
+            "currency_symbol": "$",
+            "currency": null,
+            "amounts": {
+              "estimated_total": 16424
+            },
+            "period_kind": "month",
+            "period_start": "2026-12-01",
+            "period_end": "2026-12-30"
+          }
+        ]
+      }
+    },
+    {
+      "id": "discord-1588387609464283138-5",
+      "source": {
+        "type": "discord_attachment",
+        "message_url": "https://discord.com/channels/1214635502985023548/1343235183481978940/1588387609464283138",
+        "server_id": "1214635502985023548",
+        "channel_id": "1343235183481978940",
+        "message_id": "1588387609464283138",
+        "posted_at": "2027-01-01T03:45:16.911+01:00",
+        "timezone": "Europe/Paris",
+        "attachment_ordinal": 5,
+        "attachment_count": 5,
+        "media_saved": false
+      },
+      "tags": [
+        "dashboard",
+        "rewards_dashboard"
+      ],
+      "observed": {
+        "panels": [
+          {
+            "view": "rewards_dashboard",
+            "language": "fr",
+            "currency_symbol": "€",
+            "currency": "EUR",
+            "amounts": {
+              "estimated_total": 72557
+            },
+            "period_kind": "month",
+            "period_start": "2026-12-01",
+            "period_end": "2026-12-30"
+          }
+        ]
+      }
+    },
+    {
+      "id": "discord-1588661562162413578-1",
+      "source": {
+        "type": "discord_attachment",
+        "message_url": "https://discord.com/channels/613684254366236682/1204925356419715073/1588661562162413578",
+        "server_id": "613684254366236682",
+        "channel_id": "1204925356419715073",
+        "message_id": "1588661562162413578",
+        "posted_at": "2027-01-01T21:53:52.324+01:00",
+        "timezone": "Europe/Paris",
+        "attachment_ordinal": 1,
+        "attachment_count": 1,
+        "media_saved": false
+      },
+      "tags": [
+        "dashboard",
+        "analytics_overview"
+      ],
+      "observed": {
+        "panels": [
+          {
+            "view": "analytics_overview",
+            "language": "en",
+            "currency_symbol": "$",
+            "currency": null,
+            "period_label": "28 days",
+            "period_start": "2026-12-03",
+            "period_end": "2026-12-30",
+            "amounts": {
+              "estimated_total": 292436
+            },
+            "metrics": {
+              "post_views": "3.2M",
+              "profile_views": "13.2K",
+              "likes": "151.1K",
+              "comments": "4.1K",
+              "shares": "12.3K"
             }
           }
         ]
